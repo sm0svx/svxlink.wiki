@@ -28,7 +28,7 @@ This page contain some SvxLink related links.
 [[SvxLinksystems]]
 === SvxLink systems ===
 
-* link:http://www.pgo.chiba.jp/SvxLink/?SvxLink+User+List+all+over+the+world.[
+* link:http://www.pgo.chiba.jp/SvxLink/?SvxLink#kaee54d3[
   SvxLinkUsers in the world] - by JH1PGO
 * http://sk3w.se/?page_id=87[SK3GW Repeater] - Repeater in Gävle, Sweden
 
