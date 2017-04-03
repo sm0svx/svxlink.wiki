@@ -95,7 +95,7 @@ sudo apt-get install cmake libsigc++-2.0-dev libasound2-dev libpopt-dev libgcryp
 .. download svxlink-master.zip from main Git Repo page
 ... There are actually a few options for this:
 .... Latest master from Git tree (what I used): https://github.com/sm0svx/svxlink
-.... Latest stable (but old): https://github.com/sm0svx/svxlink/releases/tag/14.08
+.... Latest stable (but old): https://github.com/sm0svx/svxlink/releases/tag/15.11
 .... Latest zip/tgz from the main page: http://www.svxlink.org
 .. expand in /tmp
 .. follow INSTALL docs in extracted zip file with the following cmake options: 
