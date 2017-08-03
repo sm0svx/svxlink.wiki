@@ -2,6 +2,32 @@
 :hash: &#35;
 
 [[InstallationinstructionsforUbuntu1204LTS]]
+== Installation instructions for Ubuntu 16.04 minimal distributive ==
+
+Install a couple of packages that SvxLink depend on. In a terminal, type the following commands.
+[listing]
+....
+sudo apt-get update
+sudo apt-get install g++ libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt11-dev libspeex-dev libasound2-dev make alsa-utils git cmake libqt4-dev
+....
+
+
+Download and compile the source code with git command and then install it:
+
+[listing]
+....
+git clone https://github.com/sm0svx/svxlink.git
+cd svxlink
+mkdir src/build
+cd src/build
+cmake -DUSE_QT=OFF -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DCMAKE_BUILD_TYPE=Release ..
+make
+sudo make install
+
+
+....
+
+[[InstallationinstructionsforUbuntu1204LTS]]
 == Installation instructions for Ubuntu 12.04 (LTS) ==
 This instruction was written for the 13.03 release of SvxLink.
 
@@ -39,3 +65,4 @@ Now go back to the installation page and read the link:InstallationInstructions#
 == Installation instructions for Ubuntu 10.04 (LTS) ==
 
 The instructions above will also work for the previous release with long-term support (LTS).
+
