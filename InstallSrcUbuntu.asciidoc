@@ -12,6 +12,13 @@ sudo apt-get install g++ libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgc
 ....
 
 
+Add svxlink user to your Linux system
+[listing]
+....
+adduser svxlink
+....
+
+
 Download and compile the source code with git command and then install it:
 
 [listing]
