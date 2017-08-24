@@ -1,4 +1,9 @@
-To get started with **SvxReflector** you have to add **svxlink** user.
+Install a couple of packages that SvxReflector depend on. In a terminal, type the following commands.
+
+`sudo apt-get update
+sudo apt-get install g++ libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt11-dev libspeex-dev libasound2-dev make alsa-utils git cmake libqt4-dev libopus-dev opus-tools`
+
+Then add **svxlink** user.
 
 
 `adduser svxlink`
