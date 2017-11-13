@@ -46,7 +46,7 @@ version.
 
 [listing]
 ....
-svn export https://github.com/sm0svx/svxlink/trunk/src/svxlink/scripts/sounds/en_US-heather orig-ll_LL-name
+svn export https://github.com/sm0svx/svxlink-sounds-en_US-heather/trunk orig-ll_LL-name
 ....
 
 The orig-ll_LL-name directory now created should contain a base structure,
