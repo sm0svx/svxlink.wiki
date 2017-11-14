@@ -587,3 +587,17 @@ This has been reported to the developer and updated in the build info
 
 FIXED: The current master branch has this updated
 ----
+
+**Another way to start svxlink at boot**
+
+You need to wait some time after boot for Pi to initialize devices.
+It will not work when you start svxlink immediately after the boot,
+the process will run but there will be no access to PTT. Open
+/etc/rc.local and add this two lines at the end of the file, before exit 0
+
+```
+sleep 120
+/bin/bash -c '/usr/bin/svxlink --pidfile=/var/run/svxlink.pid --daemon' 
+```
+
+This will start svxlink 2 minutes after boot.
