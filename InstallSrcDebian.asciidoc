@@ -28,9 +28,9 @@ Download and compile the source code and then install it:
 
 [listing]
 ....
-curl -Lo svxlink-17.12.tar.gz https://github.com/sm0svx/svxlink/archive/17.12.tar.gz
-tar xvzf svxlink-17.12.tar.gz
-cd svxlink-17.12/src
+curl -Lo svxlink-maint.tar.gz https://github.com/sm0svx/svxlink/archive/maint.tar.gz
+tar xvzf svxlink-maint.tar.gz
+cd svxlink-maint/src
 mkdir build
 cd build
 cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var ..
