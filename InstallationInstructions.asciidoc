@@ -377,3 +377,23 @@ Say a number as intelligent as posible.
 Play the specified time. For example "playTime 13 35" will produce "One
 Thirtyfive PM", when using an English language pack and "tretton trettiofem"
 with a Swedish language pack.
+
+
+[[SvxReflectorConfiguration]]
+== SvxReflector Configuration ==
+The SvxReflector server doesn't have much to configure but you need to add at
+least one user to be able to connect. You need a user under the [USERS] section
+and that should point to a corresponding variable under the [PASSWORDS]
+section. Many users may share the same password if desired. The must be a
+unique user (e.g. callsign) for each connecting node.
+
+The default LISTEN_PORT is 5300. Don't change that unless you have a good
+reason. Make sure that your firewall will let through incoming connection on
+5300/tcp. No other ports should have to be opened.
+
+On the SvxLink server side a ReflectorLogic need to be configured.
+
+For more details, have a look at the
+link:http://svxlink.org/doc/man/man1/svxreflector.1.html[svxlink] and
+link:http://svxlink.org/doc/man/man5/svxreflector.conf.5.html[svxlink.conf]
+manual pages.
