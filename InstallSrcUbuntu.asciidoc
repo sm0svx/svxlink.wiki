@@ -1,7 +1,49 @@
 :star: &#42;
 :hash: &#35;
 
-[[InstallationinstructionsforUbuntu1204LTS]]
+[[InstallationinstructionsforUbuntu1604LTS]]
+== Installation instructions for Ubuntu 16.04 (LTS) ==
+This instruction was written for the 17.12 release of SvxLink.
+
+There are link:InstallBinUbuntu#binary[packages for Ubuntu] but it is quite
+easy to compile SvxLink from source. First, install a couple of packages that
+SvxLink depend on. In a terminal, type the following commands.
+
+[listing]
+....
+sudo apt update
+sudo apt install g++ cmake make libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt11-dev libspeex-dev libasound2-dev libopus-dev librtlsdr-dev doxygen groff alsa-utils vorbis-tools curl
+....
+
+If you need Qtel you also need the QT development libraries.
+
+[listing]
+....
+sudo apt install qtbase5-dev qttools5-dev-tools
+....
+
+Download and compile the source code and then install it:
+
+[listing]
+....
+curl -Lo svxlink-maint.tar.gz https://github.com/sm0svx/svxlink/archive/maint.tar.gz
+tar xvzf svxlink-maint.tar.gz
+cd svxlink-maint/src
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var ..
+make
+make doc
+sudo useradd -r -g daemon svxlink
+sudo make install
+sudo ldconfig
+....
+
+You also need to download and install the sound files (e.g. sounds-en_US-heather-13.03.tar.bz2) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
+
+Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
+
+[[InstallationinstructionsforUbuntu1604minimaldistributive]]
 == Installation instructions for Ubuntu 16.04 minimal distributive ==
 
 Install a couple of packages that SvxLink depend on. In a terminal, type the following commands.
@@ -30,8 +72,6 @@ cd src/build
 cmake -DUSE_QT=OFF -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DCMAKE_BUILD_TYPE=Release ..
 make
 sudo make install
-
-
 ....
 
 [[InstallationinstructionsforUbuntu1204LTS]]
