@@ -1,6 +1,50 @@
 :star: &#42;
 :hash: &#35;
 
+[[InstallationinstructionsforDebian8Jessie]]
+== Installation instructions for Debian 8 (Jessie) ==
+This instruction was written for the 17.12 release of SvxLink.
+
+SvxLink packages are available in the Debian repositories
+but if you want to compile the latest version, follow this guide.
+
+First, install a couple of packages that SvxLink depend on. In a terminal, type
+the following commands as user 'root'.
+
+[listing]
+....
+apt update
+apt install g++ cmake make libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl8.5-dev libgcrypt11-dev libspeex-dev libasound2-dev libopus-dev librtlsdr-dev doxygen groff alsa-utils vorbis-tools curl
+....
+
+If you need Qtel you also need the QT development libraries.
+
+[listing]
+....
+apt install libqt4-dev
+....
+
+Download and compile the source code and then install it:
+
+[listing]
+....
+curl -Lo svxlink-17.12.tar.gz https://github.com/sm0svx/svxlink/archive/17.12.tar.gz
+tar xvzf svxlink-17.12.tar.gz
+cd svxlink-17.12/src
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var ..
+make
+make doc
+sudo useradd -r -g daemon svxlink
+sudo make install
+sudo ldconfig
+....
+
+You also need to download and install the sound files (e.g. svxlink-sounds-en_US-heather-16k-13.12.tar.bz2) as described in the link:InstallationInstructions#Installationfromsource[main installation instruction] if you want to run SvxLink Server.
+
+Now go back to the installation page and read the link:InstallationInstructions#Postinstallstuff[post install stuff chapter].
+
 [[InstallationinstructionsforDebian7Wheezy]]
 == Installation instructions for Debian 7 (Wheezy) ==
 This instruction was written for the 13.12 release of SvxLink.
