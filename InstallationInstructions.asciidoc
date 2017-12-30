@@ -394,6 +394,6 @@ reason. Make sure that your firewall will let through incoming connection on
 On the SvxLink server side a ReflectorLogic need to be configured.
 
 For more details, have a look at the
-link:http://svxlink.org/doc/man/man1/svxreflector.1.html[svxlink] and
-link:http://svxlink.org/doc/man/man5/svxreflector.conf.5.html[svxlink.conf]
+link:http://svxlink.org/doc/man/man1/svxreflector.1.html[svxreflector] and
+link:http://svxlink.org/doc/man/man5/svxreflector.conf.5.html[svxreflector.conf]
 manual pages.
