@@ -71,9 +71,16 @@ directory. Your home directory will do fine for example.
 
 The install step must be done as user root but the rest should be done as an ordinary
 user. The example below will install the SvxLink files in /usr, /etc and /var. 
-**You will also need to create a system user called 'svxlink' before installing if it
-does not already exist. The 'daemon' group is also needed so if that does not exist
-it must also be created.**
+
+You will also need to create a system user called 'svxlink' before installing
+if it does not already exist. The 'daemon' group is also needed so if that does
+not exist it must also be created. The following command will work on most
+distributions.
+
+[listing]
+....
+useradd -r -g daemon svxlink
+....
 
 [listing]
 ....
@@ -85,7 +92,6 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc \
       -DLOCAL_STATE_DIR=/var ..
 make
 make doc
-useradd -r -g daemon svxlink
 make install
 ldconfig
 ....
