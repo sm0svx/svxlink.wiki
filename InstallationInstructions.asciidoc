@@ -41,10 +41,10 @@ The following are recommended:
 
 * http://www.alsa-project.org/main/index.php/Download[libasound] -- For ALSA support
 * http://www.speex.org/[speex] -- Improved audio quality for EchoLink and remote transceivers
+* http://www.opus-codec.org/[opus] -- Improved audio quality for remote transceivers and SvxReflector
 
 The following are optional:
 
-* http://www.opus-codec.org/[opus] -- Improved audio quality for remote transceivers
 * http://sdr.osmocom.org/trac/wiki/rtl-sdr[rtl-sdr] -- For native RTL2832U DVB-T USB dongle SDR support
 * http://www.stack.nl/~dimitri/doxygen[Doxygen] -- To generate developer documentation
 * http://www.gnu.org/software/groff[Groff] -- To generate manual pages
@@ -53,7 +53,7 @@ You can probably find prebuilt binaries for
 these libs for your distribution. Otherwise you will just have to compile them
 as well.
 
-To compile Qtel, version 4 of the link:http://qt-project.org/[Qt widget toolkit]
+To compile Qtel, version 4 or 5 of the link:http://qt-project.org/[Qt widget toolkit]
 and the X window system are needed. There is a good chance that these will
 already be installed on your system. If Qt is not installed, find a prebuilt
 package or compile it from source. If the X window system is not installed, you
@@ -63,7 +63,7 @@ Now download the link:https://github.com/sm0svx/svxlink/releases/latest[latest
 sources] for SvxLink. If you are going to run the svxlink-server, you will also
 need the
 link:https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases[sounds-ll_LL-name-ss-YY.MM.tar.gz]
-with the matching date and desired language code (en_US for English). "name"
+with the matching date (or latest if no matching) and desired language code (en_US for English). "name"
 can for example be the name of the speech synthesizer that generated the sound
 files. "ss" is the sampling rate. 16k is the normal sampling rate to use in
 SvxLink. Find a good spot to unpack and compile the source and cd into that
@@ -85,6 +85,7 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc \
       -DLOCAL_STATE_DIR=/var ..
 make
 make doc
+useradd -r -g daemon svxlink
 make install
 ldconfig
 ....
@@ -97,7 +98,7 @@ specifying the correct language code, name and version.
 [listing]
 ....
 cd /usr/share/svxlink/sounds
-tar xvzf /path-to-wherever-you-put-the-tar-file/svxlink-sounds-ll_LL-name-16k-YY.MM.tar.bz2
+tar xvjf /path-to-wherever-you-put-the-tar-file/svxlink-sounds-ll_LL-name-16k-YY.MM.tar.bz2
 ln -s ll_LL-name-16k ll_LL
 ....
 
