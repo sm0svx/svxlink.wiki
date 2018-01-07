@@ -72,6 +72,7 @@ cd src/build
 cmake -DUSE_QT=OFF -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DCMAKE_BUILD_TYPE=Release ..
 make
 sudo make install
+sudo ldconfig
 ....
 
 [[InstallationinstructionsforUbuntu1204LTS]]
