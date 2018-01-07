@@ -7,21 +7,20 @@ This instruction explains how to install SvxLink with packages from the Raspbian
 
 
 ## Download and install image
-Download the image, Raspbian Stretch:
-[[https://www.raspberrypi.org/downloads/raspbian/]]
+Download the image, Raspbian Stretch: https://www.raspberrypi.org/downloads/raspbian/
 
 _**Details:**_
 _The official Raspbian installation instruction can be found here._
-_[[https://www.raspberrypi.org/documentation/installation/installing-images/README.md]]_
+_https://www.raspberrypi.org/documentation/installation/installing-images/README.md_
 
 Download the image installation program **"Etcher"** and install the image on the card:
-[[https://etcher.io/]]
+https://etcher.io/
 
 Before inserting the SD-card in the Raspberry, **enable ssh**. Add a file named "ssh" in the root of the SD-card.
-[[https://www.raspberrypi.org/documentation/remote-access/ssh/]]
+https://www.raspberrypi.org/documentation/remote-access/ssh/
 
 Insert the SD-card and boot the Raspberry. The Raspberry PI will start with DHCP enabled (automatically request an ip-address from your local router). Find the ip-address of the raspberry pi, and logon. 
-_**Details:** [[https://www.raspberrypi.org/documentation/remote-access/ip-address.md]]_
+_**Details:** https://www.raspberrypi.org/documentation/remote-access/ip-address.md_
 
 ### Login and password
 If you have a monitor and keyboard connected to your Raspberry, just logon at the prompt after it has started. You can also connect via ssh, without a monitor and keyboard connected. Good tools for SSH on Windows are: http://www.putty.org/[Putty] or https://mobaxterm.mobatek.net/download.html[MobaXterm]
