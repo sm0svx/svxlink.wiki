@@ -51,7 +51,7 @@ If you can not reconnect to the new static ip address, something is wrong. Try p
 
 ## Install SvxLink
 
-The most current SvxLink package is called **15.11+20171207~git445-380e5333-1** (soon to be updated to 17.12.1) The package is not available directly in in the Raspbian Stretch image, but in the "testing" software repository (Buster release). To install the latest release, we temporarily add the Buster software repository and install SvxLink.
+The most current version of the SvxLink packages for Raspbian is called **15.11+20171207~git445-380e5333-1** (soon to be updated to 17.12.1) The packages is not available directly in in the Raspbian Stretch image, but in the "testing" software repository (Buster release). To install the latest release, we temporarily add the Buster software repository and install SvxLink.
 
   sudo echo 'deb http://mirrordirector.raspbian.org/raspbian/ buster main' >> /tmp/svxlink.list
   sudo mv /tmp/svxlink.list /etc/apt/sources.list.d/
@@ -93,7 +93,7 @@ In the SimplexLogic section, change the RX to NONE, and set your CALLSIGN.
   MODULES=ModuleHelp,ModuleParrot,ModuleEchoLink,ModuleTclVoiceMail
   CALLSIGN=SK3W
 
-For the 15.11+20171207~git445-380e5333-1 SvxLink package we also need to change owner of two directories.
+For the version 15.11+20171207~git445-380e5333-1 of the SvxLink package, we also need to change owner of two directories.
 
   sudo chown svxlink:daemon /var/spool/svxlink/qso_recorder
   sudo chown svxlink:daemon /var/spool/svxlink/voice_mail
@@ -140,14 +140,15 @@ Stop SvxLink by pressing ctrl-c. If the volume is too low, use alsamixer to incr
 ## Configuration
 
 Congratulations! You have successfully installed SvxLink! Now the fun begins.
+
 You should read the https://github.com/sm0svx/svxlink/wiki/InstallationInstructions#Postinstallstuff[Post installation stuff] chapter.
 
 
 ## Good to know
-The normal way to start and stop SvxLink on Rasbian is via scripts.
+The normal way to start and stop SvxLink on Raspbian is via scripts.
 
   sudo systemctl start svxlink
-  sudo systemctl start svxlink
+  sudo systemctl stop svxlink
   
 Monitor the system via the svxlink log.
 
