@@ -101,7 +101,7 @@ In the SimplexLogic section, change the RX to NONE, and set your CALLSIGN.
 For the version 15.11+20171207~git445-380e5333-1 of the SvxLink package, we also need to change owner of two directories.
 
   sudo chown svxlink:daemon /var/spool/svxlink/qso_recorder
-  sudo chown svxlink:daemon /var/spool/svxlink/voice_mail
+  sudo chown svxlink:daemon /var/spool/svxlink/propagation_monitor
 
 SvxLink is normally started from the a start script, but as a test it can be started on the command prompt. We start the program as the svxlink user. You will see some errors on missing configuration for echolink, this can be configured later. 
 
