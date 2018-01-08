@@ -33,7 +33,7 @@ Change the default password "raspberry" to something else, the command passwd wi
 
 [listing]
 ....
-passwd newpassword
+passwd
 ....
 
 ### Set static ip-address
