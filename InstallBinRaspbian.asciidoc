@@ -29,8 +29,7 @@ If you have a monitor and keyboard connected to your Raspberry, just logon at th
 
 **password:** raspberry
 
-Change the default password "raspberry" to something else, the command below change the password to "newpassword".
-
+Change the default password "raspberry" to something else, the command passwd will change the password:
 
 [listing]
 ....
@@ -52,9 +51,8 @@ If you can not reconnect to the new static ip address, something is wrong. Try p
 ## Install SvxLink
 
 The most current version of the SvxLink packages for Raspbian is called **15.11+20171207~git445-380e5333-1** (soon to be updated to 17.12.1) The packages is not available directly in in the Raspbian Stretch image, but in the "testing" software repository (Buster release). To install the latest release, we temporarily add the Buster software repository and install SvxLink.
-
-  sudo echo 'deb http://mirrordirector.raspbian.org/raspbian/ buster main' >> /tmp/svxlink.list
-  sudo mv /tmp/svxlink.list /etc/apt/sources.list.d/
+  
+  echo 'deb http://mirrordirector.raspbian.org/raspbian/ buster main' | sudo tee /etc/apt/sources.list.d/svxlink.list
   sudo apt-get update
 
 **Note:** Do NOT upgrade your complete system. We only want the SvxLink applications from the "buster" release!
