@@ -8,7 +8,7 @@
 This configuration can be used to transfer audio between two QTHs with remotetrx. It is the simplest possible configuration. No squelch and no PTT. Only audio transfer.
 
 [[Remoteside]]
-=== Remote side, with RX ===
+=== Remote side ===
 [listing]
 ....
 [GLOBAL]
