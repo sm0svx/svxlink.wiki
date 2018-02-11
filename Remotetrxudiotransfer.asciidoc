@@ -5,10 +5,12 @@
 [[Configurationtotransferaudiowithremotetrx]]
 == Configuration to transfer audio with remotetrx ==
 
-This configuration can be used to transfer audio between two QTHs with remotetrx. It is the simplest possible configuration. No squelch and no PTT. Only audio transfer.
+This configuration can be used to transfer audio between two QTHs with RemoteTrx. It is the simplest possible configuration. No squelch and no PTT. Only continuous audio transfer.
 
 [[Remoteside]]
 === Remote side ===
+Create a remotetrx.conf configuration file for the remote side. You can place it anywhere you want but the standard place is ~/.svxlink/remotetrx.conf or /etc/svxlink/remotetrx.conf. If you place it anywhere else you need to point the file out using the --config command line option. The contents should be the following.
+
 [listing]
 ....
 [GLOBAL]
@@ -38,6 +40,8 @@ PTT_TYPE=NONE
 ....
 
 [[Localside]]
+Create a remotetrx.conf configuration file for the local side. You can place it anywhere you want but the standard place is ~/.svxlink/remotetrx.conf or /etc/svxlink/remotetrx.conf. If you place it anywhere else you need to point the file out using the --config command line option. The contents should be the following.
+
 === Local side ===
 [listing]
 ....
@@ -79,3 +83,11 @@ PTT_TYPE=NONE
 ....
 
 To use PTT and squelch, have a look in the svxlink.conf manual page how to set that up. A lot of help can also be found in the default remotetrx.conf configuration file.
+
+[[Runningit]]
+=== Running it ===
+Now just start remotetrx on both sides using.
+
+  remotetrx --config /path/to/remotetrx.conf
+
+You may leave out the --config option if you have placed the remotetrx.conf configuration file in any of the default locations, ~/.svxlink/remotetrx.conf or /etc/svxlink/remotetrx.conf.
