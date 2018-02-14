@@ -171,7 +171,7 @@ Below is an example how to configure gpio4 for PTT in  /etc/svxlink/gpio.conf
   # File access mode for the GPIO device files
   #GPIO_MODE="0664"
 
-In the /etc/svxlink/svxlink.conf you should change the following line in the [Tx1] section:
+In the /etc/svxlink/svxlink.conf you should change the following lines in the [Tx1] section:
 
   [Tx1]
   PTT_TYPE=GPIO
@@ -186,8 +186,6 @@ The normal way to start and stop SvxLink on Raspbian is via scripts.
 
   sudo systemctl start svxlink
   sudo systemctl stop svxlink
-
-### Other  
 
 Monitor the system via the svxlink log.
 
