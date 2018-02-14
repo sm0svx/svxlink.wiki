@@ -140,16 +140,55 @@ Stop SvxLink by pressing ctrl-c. If the volume is too low, use alsamixer to incr
 ## Configuration
 
 Congratulations! You have successfully installed SvxLink! Now the fun begins.
+You will need to configure svxlink to match your system setup.
 
 You should read the https://github.com/sm0svx/svxlink/wiki/InstallationInstructions#Postinstallstuff[Post installation stuff] chapter.
 
+Below are some specific settings related to Raspbian and this current package **17.12.1-2**.
+
+### GPIO Configuration (NOT verified instruction...)
+
+If you use GPIO pins, add the svxlink user to the gpio group:
+
+  sudo gpasswd -a svxlink gpio
+
+Before you make changes to the /etc/svxlink/gpio.conf, you should stop svxlink and stop the gpio setup.
+
+  sudo systemctl stop svxlink
+  sudo systemctl stop svxlink_gpio_setup
+
+Below is an example how to configure gpio4 for PTT in  /etc/svxlink/gpio.conf
+
+**Note:** Also comment the three rows for GPIO_USER, GPIO_GROUP and GPIO_MODE.
+ 
+  # Space separated list of GPIO pins that point OUT and have an
+  # Active HIGH state (3.3v = ON, 0v = OFF)
+  GPIO_OUT_HIGH="gpio4"
+  # User that should own the GPIO device files
+  #GPIO_USER="svxlink"
+  # Group for the GPIO device files
+  #GPIO_GROUP="daemon"
+  # File access mode for the GPIO device files
+  #GPIO_MODE="0664"
+
+In the /etc/svxlink/svxlink.conf you should change the following line in the [Tx1] section:
+
+  [Tx1]
+  PTT_TYPE=GPIO
+  PTT_PIN=gpio4
+
+When ready, start svxlink (the svxlink_gpio_setup will be started automatically).
+  
+  sudo systemctl start svxlink
 
 ## Good to know
 The normal way to start and stop SvxLink on Raspbian is via scripts.
 
   sudo systemctl start svxlink
   sudo systemctl stop svxlink
-  
+
+### Other  
+
 Monitor the system via the svxlink log.
 
   tail -f /var/log/svxlink
