@@ -342,8 +342,12 @@ Create a shortcut to go to the svxlink screen by simply typing 'el' from any fol
 `sudo screen -x svxlink` <br> <br>
 `sudo chmod +x /usr/local/bin/el`
 
+Start SvxLink (running as SvxReflector client) by typing `sudo svxlink` at the terminal. 
+
 ## SvxReflector server
 If you want to start SvxReflector as a server you need to do the following. 
+
+Start SvxLink (running as SvxReflector server) by typing `sudo svxreflector` at the terminal. 
 
 ## Based on documents and manuals
 http://www.svxlink.org/doc/man/man5/svxreflector.conf.5.html <br>
