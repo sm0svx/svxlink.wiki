@@ -27,7 +27,6 @@ At this stage we successfully installed SvxLink.
 
 ## SvxReflector client
 Now we need to connect SvxLink (running as SvxReflector client) to SvxLink (running as SvxReflector server).  
-SvxLink connected to SvxReflector server
 
 ### Example of svxlink.conf.
 
