@@ -25,9 +25,8 @@ Then, put this code to the terminal
 
 At this stage we successfully installed SvxLink. 
 
-## SvxReflector server
-
-## SvxReflector client 
+## SvxReflector client
+Now we need to connect SvxLink (running as SvxReflector client) to SvxLink (running as SvxReflector server).  
 SvxLink connected to SvxReflector server
 
 ### Example of svxlink.conf.
@@ -344,6 +343,8 @@ Create a shortcut to go to the svxlink screen by simply typing 'el' from any fol
 `sudo screen -x svxlink` <br> <br>
 `sudo chmod +x /usr/local/bin/el`
 
+## SvxReflector server
+If you want to start SvxReflector as a server you need to do the following. 
 
 ## Based on documents and manuals
 http://www.svxlink.org/doc/man/man5/svxreflector.conf.5.html <br>
