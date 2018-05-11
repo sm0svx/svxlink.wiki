@@ -28,7 +28,11 @@ At this stage we successfully installed SvxLink.
 ## SvxReflector server
 
 ## SvxReflector client 
-SvxLink connected to SvxReflector server. Example of svxlink.conf.  
+SvxLink connected to SvxReflector server
+
+### Example of svxlink.conf.
+
+#####Configuration file for the SvxLink server######
 
 [GLOBAL]<br>
 #MODULE_PATH=/usr/lib/arm-linux-gnueabihf/svxlink<br>
@@ -313,6 +317,32 @@ BEACON_INTERVAL=10<br>
 #TONE=136<br>
 COMMENT=SvxLink by SM0SVX (www.svxlink.org)<br>
 
+#####End of the configuration file for the SvxLink server######
+
+### Installing Screen (OPTIONAL but recommended)
+The program, Screen, or GUI Screen, is a program that allows multiple command line desktops. 
+- Screen allows you to view the activity of your SVXLink when you login via SSH.
+- Without screen, you can only view SVXLink's activity via viewing the log files.
+
+Download and install Screen
+`sudo apt-get install screen`<br>
+
+Modify the rc.local file to start SVXLink in a 'screen' named 'svxlink'. <br>
+`sudo nano /etc/rc.local`<br>
+
+Add following string 
+
+`sudo screen -dmS "svxlink" svxlink`<br>
+`exit 0 `<br>
+Save and exit
+
+Create a shortcut to go to the svxlink screen by simply typing 'el' from any folder.<br>
+
+`sudo nano /usr/local/bin/el`
+
+`#!/bin/bash` <br>
+`sudo screen -x svxlink` <br> <br>
+`sudo chmod +x /usr/local/bin/el`
 
 
 ## Based on documents and manuals
