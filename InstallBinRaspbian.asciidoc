@@ -29,7 +29,7 @@ If you have a monitor and keyboard connected to your Raspberry, just logon at th
 
 **password:** raspberry
 
-Change the default password "raspberry" to something else, the command passwd will change the password:
+Change the default password "raspberry" to something else, the command **passwd** will change the password:
 
 [listing]
 ....
