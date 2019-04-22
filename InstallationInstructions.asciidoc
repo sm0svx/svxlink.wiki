@@ -30,8 +30,8 @@ continue below reading the <<Postinstallstuff,post install stuff chapter>>.
 [[Installationfromsource]]
 == Installation from source ==
 If you are not running one of the distributions that there are prebuilt
-binaries for, you will have to build the whole thing from source. SvxLink have
-a few dependencies that you have to satisfy before trying to compile. The following are required:
+binaries for, you will have to build the whole thing from source. SvxLink has
+a few dependencies that you need to install before trying to compile. The following are required:
 
 * http://ftp.gnome.org/pub/GNOME/sources/libsigc{plus}{plus}/[libsigc{plus}{plus} 2]
 * http://libgsm.sourcearchive.com/[gsm]
