@@ -343,14 +343,14 @@ Stop a previously started recording.
 There are also a couple of convenience functions implemented in TCL:
 
 *playMsg* 'context name'::
-This function also play a file. It actually use the playFile function to play
+This function also plays a file. It actually uses the playFile function to play
 the file. The path to the file to play is formed as follows: event.tcl
 directory/sounds/language/context/name.\{raw,wav,gsm}. If no matching sound
 clip is found in the directory specified by "context", the Default directory
 will be searched.
 
 *playSubcommands* 'context basename header'::
-Play a range of subcommand description files. The file names must be on the
+Play a range of subcommand description files. The file names must be in the
 format <basename><command number>[ABCD{star}#]. The last characters are
 optional. Each matching sound clip will be played in sub command number order,
 prefixed with the command number. context - The context to look for the sound
@@ -361,16 +361,16 @@ sound clips to find. header - A header sound clip to play first.
 Spell the specified word using a phonetic alphabet.
 
 *playTwoDigitNumber* 'number'::
-Say the specified two digit number (00 - 99).
+Say the specified two-digit number (00 - 99).
 
 *playThreeDigitNumber* 'number'::
-Say the specified three digit number (000 - 999).
+Say the specified three-digit number (000 - 999).
 
 *spellNumber* 'number'::
-Spell the specified number digit for digit.
+Spell the specified number digit by digit.
 
 *playNumber* 'number'::
-Say a number as intelligent as posible.
+Say a number as intelligently as posible.
 
 *playTime* 'hour minute'::
 Play the specified time. For example "playTime 13 35" will produce "One
@@ -388,10 +388,10 @@ Many users may share the same password if desired. There must be a unique user
 (e.g. callsign) for each connecting node.
 
 The default LISTEN_PORT is 5300. Don't change that unless you have a good
-reason. Make sure that your firewall will let through incoming connection on
-5300/tcp. No other ports should have to be opened.
+reason. Make sure that your firewall will let through incoming connections on
+5300/tcp. No other ports need to be opened.
 
-On the SvxLink server side a ReflectorLogic need to be configured.
+On the SvxLink server side a ReflectorLogic needs to be configured.
 
 For more details, have a look at the
 link:http://svxlink.org/doc/man/man1/svxreflector.1.html[svxreflector] and
