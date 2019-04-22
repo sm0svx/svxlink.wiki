@@ -321,9 +321,8 @@ less painful.
 There are a couple of functions that can be used within a TCL function to make things happen in the SvxLink core.
 
 *playFile* 'filename'::
-Play the file specified by filename. The filename may be given with an
-absolute path or a path relative to the directory where the events.tcl script
-is stored. Supported formats are "raw" (16 bit signed samples 16kHz sampling rate),
+Play the specified file. The filename may be an absolute path or a path relative to the directory where
+the events.tcl script is stored. Supported formats are "raw" (16 bit signed samples 16kHz sampling rate),
 "wav" (16 bit signed samples 16kHz sampling rate) or "gsm".
 
 *playTone* 'fq amplitude length'::
