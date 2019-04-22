@@ -141,8 +141,8 @@ computer to the transceiver. At the moment I am using a simple interface
 consisting of an audio transformer for car stereos to isolate the audio lines
 and an opto-coupler to isolate the PTT line.  For a long time I just used a
 simple direct, non-isolated, connection between the transceiver and the
-computer. This also work well in some cases but I have actually fried one sound
-card this way. Also, there is always a risk to get problems with audio hum if
+computer. This also works well in some cases but I have actually fried one sound
+card this way. Also, there is always a risk of problems with audio hum if
 using a non-isolated interface.
 
 There is an link:http://lea.hamradio.si/~s57nan/ham_radio/svx_intf/[interface designed by Aleks, s54s].
