@@ -221,9 +221,8 @@ distort the signal if the level is set too high. Instead, use the PREAMP
 configuration variable if received audio is too low.
 
 *Note:* It is VERY important NOT to distort the input signal. This will
-significantly lower the performance of the signal processing code in SvxLink.
-You may experience that DTMF digits are not detected, CTCSS squelch is clipping
-etc.
+significantly lower the performance of the signal processing code in SvxLink, 
+so DTMF digits may not be detected, CTCSS squelch may not work, etc.
 
 
 [[SvxLinkserverconfiguration]]
