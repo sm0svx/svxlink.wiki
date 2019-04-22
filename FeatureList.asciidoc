@@ -81,7 +81,7 @@ These are the most important features of the SvxLink server application.
       - Control other DTMF controlled stations on the same frequency
 //    * A propagation monitor module that read back propagation warnings from
 //      DXMAPS (www.dxmaps.com) alert emails.
-    * A selective calling encoder module that use DTMF commands to make
+    * A selective calling encoder module that uses DTMF commands to make
       link:SvxLink[SvxLink] send out selective calling sequences.
     * Possible to write new modules in the TCL scripting language
 
