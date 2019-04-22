@@ -200,7 +200,7 @@ times and adjust the Pcm and Vol sliders to the highest volume possible without
 distortion.
 
 To adjust the audio input level, start by opening the squelch on the receiver
-so that SvxLink just hear noise. Pull the audio input gain sliders up until you
+so that SvxLink just hears noise. Pull the audio input gain sliders up until you
 see messages about distortion printed on the console. Then lower the audio gain
 until no distortion messages are printed. If you cannot make SvxLink print
 distortion messages, the input level is too low. You should try to fix this on
