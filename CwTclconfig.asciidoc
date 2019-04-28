@@ -78,7 +78,7 @@ proc repeater_down {} {
 
 ------------------------------------------------------------------
 
-In the file Logic.tcl you have to make a simular change
+In the file Logic.tcl you have to make a similar change
 
 ------------------------------------------------------------------
 
