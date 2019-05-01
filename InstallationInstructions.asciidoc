@@ -137,28 +137,11 @@ If you are going to run the svxlink server, read on.
 [[Hardware]]
 == Hardware ==
 To run the SvxLink server, some kind of hardware is needed to connect the
-computer to the transceiver. At the moment I am using a simple interface
-consisting of an audio transformer for car stereos to isolate the audio lines
-and an opto-coupler to isolate the PTT line.  For a long time I just used a
-simple direct, non-isolated, connection between the transceiver and the
-computer. This also works well in some cases but I have actually fried one sound
-card this way. Also, there is always a risk of problems with audio hum if
-using a non-isolated interface.
+computer to the transceiver.
 
-There is an link:http://lea.hamradio.si/~s57nan/ham_radio/svx_intf/[interface designed by Aleks, s54s].
-I used this interface for many years but after switching to new computer
-hardware, a Cubieboard, I discovered that it dampened the outgoing low
-frequencies too much, so transmitted CTCSS did not work properly. It worked OK
-on my old computer so maybe it's the combination of the Cubieboard and the S54S
-interface that does not work.
+It is possible under some circumstances to just use straight connections from the sound card to the transceiver but there is a risk of hardware damage and/or audio hum if it's done wrong.
 
-WB0RXX/Tim has constructed an interface circuit that he use with his SvxLink system. The schematic can be found link:http://hacem.org/pdf/Svxlink_interface.pdf[here].
-
-Typical link:EchoLink[EchoLink] hardware may work with SvxLink as well. Have a
-look at the link:http://www.echolink.org/interfaces.htm[EchoLink interfaces
-page]. However, I have not tried any of these so there are no guarantees.
-Please tell me if you get any of the interfaces working or if they are not
-working.
+Have a look at link:Hardware[this page] for more specific information on different interface hardware.
 
 
 [[Audioleveladjustment]]
