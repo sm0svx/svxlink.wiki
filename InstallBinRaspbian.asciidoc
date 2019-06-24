@@ -1,5 +1,6 @@
 # Installation instruction for Raspbian
 
+*PLEASE NOTE: THIS INSTRUCTION WILL NEED UPDATES FOR THE LATEST RASPBIAN RELEASE*
 
 These instructions explain how to install SvxLink on a Raspberry Pi, with pre-compiled packages from the official Raspbian software repository. It does not cover all parts of the installation and configuration in detail, but it should be easy to understand, even for someone with limited Linux knowledge and experience.
 
