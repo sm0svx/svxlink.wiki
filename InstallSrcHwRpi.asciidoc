@@ -3,6 +3,9 @@
 
 [[RaspberryPi]]
 == Raspberry Pi ==
+
+Link to the old instruction link:InstallSrcHwRpiOld[InstallSrcHwRpiOld]
+
 Tips for installing link:SvxLink[SvxLink] on the Raspberry Pi.
 
 [[Compilation]]
