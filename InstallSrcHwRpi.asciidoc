@@ -4,6 +4,8 @@
 [[RaspberryPi]]
 == Raspberry Pi ==
 
+This is a quick instruction on how to install svxlink from source code. An easier ways is to use precomplef packageas already available in the latest Raspbian release.
+
 Link to the old instruction link:InstallSrcHwRpiOld[InstallSrcHwRpiOld]
 
 ### Configure some Raspberry stuff (optional)
