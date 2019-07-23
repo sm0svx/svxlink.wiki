@@ -46,3 +46,7 @@ Link to the old instruction link:InstallSrcHwRpiOld[InstallSrcHwRpiOld]
 
 ### Monitor logfile
   tail -f /var/log/svxlink
+
+## GPIO Configuration
+
+TODO
