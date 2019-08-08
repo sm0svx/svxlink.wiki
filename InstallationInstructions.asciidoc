@@ -80,7 +80,7 @@ distributions.
 useradd -r -g daemon svxlink
 ....
 
-The install step must be done as user root but the rest should be done as an
+The install and ldconfig step must be done as user root but the rest should be done as an
 ordinary user. The example below will install the SvxLink files in /usr, /etc
 and /var. 
 
@@ -94,8 +94,8 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc \
       -DLOCAL_STATE_DIR=/var ..
 make
 make doc
-make install
-ldconfig
+sudo make install
+sudo ldconfig
 ....
 
 If you are going to run the SvxLink server, unpack the sound files at a good
