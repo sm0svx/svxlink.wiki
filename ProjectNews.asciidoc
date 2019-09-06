@@ -3,6 +3,9 @@
 :cl_url_base: https://github.com/sm0svx/svxlink/blob
 :dl_url_base: https://github.com/sm0svx/svxlink/releases/tag
 
+== Latest Release ==
+Information about the https://github.com/sm0svx/svxlink/releases/latest[latest release] is can be found on the https://github.com/sm0svx/svxlink/releases[Release page]
+
 
 [[Nov222015Version1511released]]
 == 22 Nov 2015: Version 15.11 released ==
