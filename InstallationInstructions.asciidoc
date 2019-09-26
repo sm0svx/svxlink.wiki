@@ -360,6 +360,8 @@ Play the specified time. For example "playTime 13 35" will produce "One
 Thirtyfive PM", when using an English language pack and "tretton trettiofem"
 with a Swedish language pack.
 
+*playDtmf* 'digits amplitude length'::
+Play DTMF digits, amplitude (0-1000) and length (milliseconds).
 
 [[SvxReflectorConfiguration]]
 == SvxReflector Configuration ==
