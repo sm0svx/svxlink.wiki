@@ -17,7 +17,7 @@ Link to the old instruction link:InstallSrcHwRpiOld[InstallSrcHwRpiOld]
   
 
 ### Create svxlink user and add to groups
-  sudo useradd -rG audio,plugdev,gpio svxlink
+  sudo useradd -rG audio,plugdev,gpio,dialout svxlink
 
 ### Download the software from Github and compile
   git clone http://github.com/sm0svx/svxlink.git
