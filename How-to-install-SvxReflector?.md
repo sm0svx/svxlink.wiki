@@ -6,8 +6,16 @@ We will compile and install SvxLink from the source.<br>
 ## Install SvxLink
 Install a couple of packages that SvxLink depend on. In a terminal, type the following commands.
 
+### For Raspbian Jessie
+
 `sudo apt-get update &&
 sudo apt-get install g++ libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt11-dev libspeex-dev libasound2-dev make alsa-utils git cmake libqt4-dev libopus-dev opus-tools libcurl-dev libjsoncpp-dev`
+
+### For Raspbian Buster Lite
+
+`sudo apt-get update &&
+sudo apt-get install g++ libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt20-dev libspeex-dev libasound2-dev make alsa-utils git cmake libqt4-dev libopus-dev opus-tools libcurl4-gnutls-dev libjsoncpp-dev`
+
 
 Then add **svxlink** user.
 
