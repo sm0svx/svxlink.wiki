@@ -17,6 +17,6 @@ The raw audio is now available on localhost at port 10000 UDP. It is also possib
 
 To save a clip of audio to file we need a utility to receive the UDP packets. One such tool is NetCat (nc).
 
-  nc -lu 10000 -w 5 | sox -traw -fb32 -r16000 - rx1.wav
+  nc -lu 10000 -w 5 | sox -traw -efloating-point -b32 -r16000 - rx1.wav
 
 Press Ctrl+C to stop the recording.
