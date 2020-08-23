@@ -35,8 +35,8 @@ Link to the old instruction link:InstallSrcHwRpiOld[InstallSrcHwRpiOld]
 Swedish:
 
   cd /usr/share/svxlink/sounds/
-  sudo curl -LO https://github.com/sm0svx/svxlink-sounds-sv_SE-elin/releases/download/next/svxlink-sounds-sv_SE-elin-16k-next.tar.bz2
-  sudo tar xvjf svxlink-sounds-sv_SE-elin-16k-next.tar.bz2
+  sudo curl -LO https://github.com/sm0svx/svxlink-sounds-sv_SE-elin/releases/download/19.09.99/svxlink-sounds-sv_SE-elin-16k-19.09.99.tar.bz2
+  sudo tar xvjf svxlink-sounds-sv_SE-elin-16k-19.09.99.tar.bz2
   sudo ln -s sv_SE-elin-16k sv_SE
 
 English:
