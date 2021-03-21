@@ -12,14 +12,14 @@ SvxLink depend on. In a terminal, type the following commands.
 [listing]
 ....
 sudo apt update
-sudo apt install g++ cmake make libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt11-dev libspeex-dev libasound2-dev libopus-dev librtlsdr-dev doxygen groff alsa-utils vorbis-tools curl
+sudo apt install g++ cmake make libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt20-dev libspeex-dev libasound2-dev libopus-dev librtlsdr-dev doxygen groff alsa-utils vorbis-tools curl libcurl4-openssl-dev
 ....
 
 If you need Qtel you also need the QT development libraries.
 
 [listing]
 ....
-sudo apt install qtbase5-dev qttools5-dev-tools
+sudo apt install qtbase5-dev qttools5-dev-tools qttools5-dev
 ....
 
 Download and compile the source code and then install it:
