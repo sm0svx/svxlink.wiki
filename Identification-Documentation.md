@@ -6,4 +6,4 @@ _(Unless overridden or expanded on by LOGICS loaded in svxlink.conf and their ev
 
 manual_identification {} is triggered by the reserved DTMF command `* #`
 
-send_short_ident{} & send_long_ident{} are also specified here as triggered byy settings in http://www.svxlink.org/doc/man/man5/svxlink.conf.5.html[svxlink.conf]
+send_short_ident{} & send_long_ident{} are also specified here as triggered byy settings in [http://www.svxlink.org/doc/man/man5/svxlink.conf.5.html]svxlink.conf
