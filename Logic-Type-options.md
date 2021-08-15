@@ -8,7 +8,7 @@ There are the following types:
 * Reflector
 * Dummy
 
-Some insight into their unique behavior can be understood by looking at their (type)Logic.cpp source files in 
+Insight into their specific behavior can be understood by looking at their (type)Logic.cpp source files in 
 
 `/svxlink/src/svxlink/svxlink/`
 
