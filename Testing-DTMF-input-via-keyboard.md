@@ -4,7 +4,7 @@ This for example can help with testing if you dont have radios hooked up or work
 
 These can be entered at the terminal after starting up the svxlink binary (not in daemon mode)
 
-An example of a successful received key press "1" input:` SimplexLogic_Port1: digit=1`
+An example of a successful received key press "1" input:` SimplexLogic: digit=1`
 
 Currently this will input the DTMF into the first Logic listed in the LOGICS section in settings svxlink.conf
 
