@@ -251,7 +251,7 @@ prompt (e.g. man svxlink.conf).
 
 After the configuration has been done, start the server by typing svxlink at
 the command prompt. It is possible to simulate DTMF input by pressing the 0-9,
-A-D, {star}, # keys. Have a look at the user documentation to begin testing the
+A-D, {star}, # keys (Not possible with --logfile option). Have a look at the user documentation to begin testing the
 server. To get help about command line options, start the svxlink server with
 the --help switch.
 
