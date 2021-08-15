@@ -10,6 +10,6 @@ There are the following types:
 
 Some insight into their unique behavior can be understood by looking at their (type)Logic.cpp source files in 
 
-`/svxlink/src/svxlink/svxlink/ folder.`
+`/svxlink/src/svxlink/svxlink/`
 
 These are extensions on the base Logic.cpp in the same location.
