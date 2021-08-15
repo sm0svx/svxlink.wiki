@@ -4,4 +4,4 @@ The three stock core identification methods: short, long and manual are specifie
 
 (unless overridden or expanded on by LOGICS loaded in svxlink.conf and their event scripts of the same filename in /usr/share/svxlink/events.d)
 
-manual_identification {} is triggered by the reserved DTMF command * #
+manual_identification {} is triggered by the reserved DTMF command `* #`
