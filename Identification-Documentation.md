@@ -1,4 +1,4 @@
-The three stock core identification methods/events: short, long and manual are originally specified in
+The three stock core identification methods/events: short, long and manual are specified in
 
   `  /usr/share/svxlink/events.d/Logic.tcl`
 
