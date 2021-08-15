@@ -20,7 +20,7 @@ below.
 
 === Core documentation ===
 
-
+* https://github.com/sm0svx/svxlink/wiki/Identification-Documentation[Documentation for standard Identifications]
 
 === Library documentation ===
 
