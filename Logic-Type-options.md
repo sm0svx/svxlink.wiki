@@ -8,7 +8,7 @@ There are the following types:
 * Reflector
 * Dummy
 
-Insight into their specific behavior can be understood by looking at their (type)Logic.cpp source files in 
+So in combination with with your Logic.tcl event file it harnesses the functions in the respectively loaded (type)Logic.cpp source files in 
 
 `/svxlink/src/svxlink/svxlink/`
 
