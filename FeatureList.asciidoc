@@ -21,7 +21,7 @@ These are the most important features of the SvxLink server application.
     * A script based (TCL) event handling system
     * Possible to use left/right stereo channels as two mono channels
     * Roger beep
-    * Trigger manual identification by pressing DTMF {star}
+    * Trigger manual identification by pressing DTMF {star} (different from short and long ident)
     * A simple shortcut, or macro, subsystem
     * Support for RTL2832U based DVB-T USB dongles for use as SDR (Software
       defined Radio) receivers
