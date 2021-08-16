@@ -25,6 +25,7 @@ below.
 * https://github.com/sm0svx/svxlink/wiki/Logic-Type-options[Documentation for Logic Types]
 * https://github.com/sm0svx/svxlink/wiki/Testing-DTMF-input-via-keyboard[Documentation for Testing DTMF via keyboard]
 * https://github.com/sm0svx/svxlink/wiki/Identification-Documentation[Documentation for Identifications]
+* https://github.com/sm0svx/svxlink/wiki/Events-Handling-System[Documentation for the Event Handling System]
 
 === Library documentation ===
 
