@@ -1,8 +1,5 @@
 [[TheEventHandlingSubsystem]]
 == The Event Handling Subsystem ==
-This chapter can be skipped on the first reading. Come back here to read this
-chapter when you feel like customizing your SvxLink server or adding your own
-features.
 
 There are a lot of sounds that should be played as a response to an event in
 the SvxLink system. To make these sounds as configurable as possible there is a
