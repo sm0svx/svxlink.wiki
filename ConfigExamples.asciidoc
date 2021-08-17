@@ -14,4 +14,5 @@ This page contain a list of examples of how to configure link:SvxLink[SvxLink] t
  * link:CwTclconfig[Howto use CW id] -- Example how to use CW identification
  * https://github.com/sm0svx/svxlink/wiki/Identification-Configuration[Identification-Configuration]
  * https://github.com/sm0svx/svxlink/wiki/How-to-trigger-a-custom-sound-recording,-tone,-morse-or-event-with-DTMF,-tone,-morse-or-event-with-DTMF[How to trigger a custom sound recording, tone, morse or event with DTMF]
- * https://github.com/sm0svx/svxlink/wiki/DTMF-and-multiple-logics[DTMF decoding byy multiple logics]
+ * https://github.com/sm0svx/svxlink/wiki/DTMF-and-multiple-logics[DTMF decoding by multiple logics]
+ * https://github.com/sm0svx/svxlink/wiki/Testing-DTMF-input-via-keyboard[Testing DTMF via keyboard]
