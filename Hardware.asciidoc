@@ -2,7 +2,7 @@
 This page contains some information on different hardware for interfacing audio, squelch and PTT to transceivers.
 
 Integrated Controller Systems::
-https://ics-ctrl.com/ Manufacture and sell online raspberry pi based controllers that are compatible with Open Repeater web interface for svxlink.
+https://ics-ctrl.com/ Manufacture( and sell online) Raspberry Pi based controllers that are compatible with Open Repeater web interface for svxlink.
 
 S56AL interface v2 RPi::
 link:http://lea.hamradio.si/~s57nan/ham_radio/svx_intf_rpi/svx_intf_rpi.html[New interface] from Aleks s56al (ex s54s) especially made for the RPi. USB audio and squelch/PTT via GPIO.
