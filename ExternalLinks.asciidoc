@@ -5,6 +5,8 @@
 == External Links ==
 This page contain some SvxLink related links.
 
+* https://openrepeater.com[Open Repeater] - A web based interface to monitor and configure svxlink on Raspberry Pi
+* https://ics-ctrl.com/[Integrated Controller Systems] - Manufacture (and sell online) Raspberry Pi based controllers that are compatible with Open Repeater web interface for svxlink.
 * http://www.echolink.org/[EchoLink] - The original link:EchoLink[EchoLink]
   software
 * http://www.hacem.org/svxlink.html[WB0RXX/Tim's SvxLink page] - Extra modules
