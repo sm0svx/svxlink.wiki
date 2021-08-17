@@ -3,6 +3,4 @@
 
 * https://github.com/sm0svx/svxlink/wiki/Testing-DTMF-input-via-keyboard[Documentation for Testing DTMF via keyboard]
 
-* https://github.com/sm0svx/svxlink/wiki/Events-Handling-System[Documentation for the Event Handling System]
 
-* https://github.com/sm0svx/svxlink/wiki/DTMF-and-multiple-logics[DTMF and multiple logics]
