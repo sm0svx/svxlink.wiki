@@ -41,3 +41,5 @@ proc dtmf_cmd_received {cmd} {
   return [Logic::dtmf_cmd_received $cmd];
 }
 ```
+
+see https://github.com/sm0svx/svxlink/wiki/Events-Handling-System for further event functions
