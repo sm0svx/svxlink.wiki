@@ -267,6 +267,8 @@ the startscript, something like /etc/init.d/svxlink start script. A logfile
 will be put in /var/log/svxlink.
 
 
+See here for further https://github.com/sm0svx/svxlink/wiki/Events-Handling-System[event system documentation] and https://github.com/sm0svx/svxlink/wiki/ConfigurationExamples[configuration examples]
+
 [[SvxReflectorConfiguration]]
 == SvxReflector Configuration ==
 The SvxReflector server doesn't have much to configure but you need to add at
