@@ -10,7 +10,8 @@
 == Configuration examples ==
 This page contain a list of examples of how to configure link:SvxLink[SvxLink] to use different features.
 
- * https://github.com/sm0svx/svxlink/wiki/Events-Handling-System[Core Event Handling TCL System]
+ * https://github.com/sm0svx/svxlink/wiki/Events-Handling-System[About the Event Handling System .tcl scripting]
+
 
  * link:LinkWithLocalMicAndSpeaker[LinkWithLocalMicAndSpeaker] -- A link with local sysop access to the radio using a microphone and a speaker.
  * link:Remotetrxudiotransfer[Remotetrx audio transfer] -- Simple audio transfer with remotetrx
