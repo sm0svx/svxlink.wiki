@@ -1,8 +1,8 @@
 * http://www.svxlink.org/doc/man/man1/svxlink.1.html[Documentation for svxlink binary] (check your install manual for latest additions)
 * http://www.svxlink.org/doc/man/man5/svxlink.conf.5.html[Documentation for svxlink.conf] (check your install manual for latest additions)
-* https://github.com/sm0svx/svxlink/wiki/Logic-Type-options[Documentation for Logic Types]
+
 * https://github.com/sm0svx/svxlink/wiki/Testing-DTMF-input-via-keyboard[Documentation for Testing DTMF via keyboard]
 
 * https://github.com/sm0svx/svxlink/wiki/Events-Handling-System[Documentation for the Event Handling System]
-* https://github.com/sm0svx/svxlink/wiki/How-to-trigger-a-custom-sound-recording,-tone,-morse-or-event-with-DTMF,-tone,-morse-or-event-with-DTMF[How to trigger a custom sound recording, tone, morse or event with DTMF]
+
 * https://github.com/sm0svx/svxlink/wiki/DTMF-and-multiple-logics[DTMF and multiple logics]
