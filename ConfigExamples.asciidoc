@@ -9,9 +9,10 @@ This page contain a list of examples of how to configure link:SvxLink[SvxLink] t
  * link:Remotetrxudiotransfer[Remotetrx audio transfer] -- Simple audio transfer with remotetrx
  * link:StreamingAudioToInternet[Streaming audio to Internet] -- Set up an audio streaming server for streaming SvxLink audio to the Internet
  * link:RecordAudioFromReceiver[Recording Audio From Receiver] -- Record audio from a receiver in order to find problems
- * link:PlotAudioRecordings[Plot Audio From Receiver] -- Example of audio characteristics from two different radios
 
 [[Tclscriptexamples]]
 === Tcl script examples ===
 
  * link:CwTclconfig[Howto use CW id] -- Example how to use CW identification
+ * https://github.com/sm0svx/svxlink/wiki/Identification-Configuration[Identification-Configuration]
+
