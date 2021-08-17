@@ -211,9 +211,6 @@ so DTMF digits may not be detected, CTCSS squelch may not work, etc.
 [[SvxLinkserverconfiguration]]
 == SvxLink server configuration ==
 
-* http://www.svxlink.org/doc/man/man1/svxlink.1.html[Documentation for svxlink binary] (check your install manual for latest additions)
-* http://www.svxlink.org/doc/man/man5/svxlink.conf.5.html[Documentation for svxlink.conf] (check your install manual for latest additions)
-
 The default configuration file for SvxLink is /etc/svxlink/svxlink.conf. Module
 configuration files are placed under /etc/svxlink/svxlink.d. Edit the
 configuration files to your liking.
@@ -228,13 +225,13 @@ convert them to the correct format using the sox application. A third way is to
 use a speech synthesizer to generate the sound clip. The default sound clips
 for SvxLink have been generated using the
 link:https://acapela-box.com/AcaBox/index.php[Acapela Box] online speech
-synthesizer. This is a commercial service though.
+synthesizer. This is a commercial service though, so otherwise search for TTS in google.
 
-Further configuration information can be found in these manual pages
+Configuration information can be found in these manual pages
 link: (check your installed manual for latest additions though)
+
 * http://svxlink.org/doc/man/man5/svxlink.conf.5.html[svxlink.conf] 
 * http://svxlink.org/doc/man/man1/svxlink.1.html[svxlink application] 
-modules:
 * link:http://svxlink.org/doc/man/man5/ModuleHelp.conf.5.html[ModuleHelp]
 * link:http://svxlink.org/doc/man/man5/ModuleParrot.conf.5.html[ModuleParrot]
 * link:http://svxlink.org/doc/man/man5/ModuleEchoLink.conf.5.html[ModuleEchoLink]
