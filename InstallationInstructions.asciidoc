@@ -230,8 +230,8 @@ synthesizer. This is a commercial service though, so otherwise search for TTS in
 Configuration information can be found in these manual pages
 link: (check your installed manual for latest additions though)
 
-* http://svxlink.org/doc/man/man5/svxlink.conf.5.html[svxlink.conf] 
 * http://svxlink.org/doc/man/man1/svxlink.1.html[svxlink application] 
+* http://svxlink.org/doc/man/man5/svxlink.conf.5.html[svxlink.conf] 
 * link:http://svxlink.org/doc/man/man5/ModuleHelp.conf.5.html[ModuleHelp]
 * link:http://svxlink.org/doc/man/man5/ModuleParrot.conf.5.html[ModuleParrot]
 * link:http://svxlink.org/doc/man/man5/ModuleEchoLink.conf.5.html[ModuleEchoLink]
