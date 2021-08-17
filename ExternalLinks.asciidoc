@@ -23,13 +23,5 @@ This page contain some SvxLink related links.
   DL1HRC
 * https://github.com/SkyAndy/svxrdb Dashboard for SvxReflector
 
-//* http://f1smf.free.fr/articles.php?lng=fr&pg=20[F1SMF SvxLink installation] -
-//  link:SvxLink[SvxLink] installation by Pascal, written in french
 
-[[SvxLinksystems]]
-=== SvxLink systems ===
-
-* link:http://www.pgo.chiba.jp/SvxLink/?SvxLink#kaee54d3[
-  SvxLinkUsers in the world] - by JH1PGO
-// * http://sk3w.se/?page_id=87[SK3GW Repeater] - Repeater in Gävle, Sweden
 
