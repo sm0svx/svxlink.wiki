@@ -1,6 +1,11 @@
 :star: &#42;
 :hash: &#35;
 
+[[Configurationdocumentation]]
+== Configuration documentation ==
+* http://www.svxlink.org/doc/man/man1/svxlink.1.html[Documentation for svxlink binary] (check your install manual for latest additions)
+* http://www.svxlink.org/doc/man/man5/svxlink.conf.5.html[Documentation for svxlink.conf] (check your install manual for latest additions)
+
 [[Configurationexamples]]
 == Configuration examples ==
 This page contain a list of examples of how to configure link:SvxLink[SvxLink] to use different features.
