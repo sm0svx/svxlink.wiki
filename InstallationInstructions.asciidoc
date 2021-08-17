@@ -210,6 +210,10 @@ so DTMF digits may not be detected, CTCSS squelch may not work, etc.
 
 [[SvxLinkserverconfiguration]]
 == SvxLink server configuration ==
+
+* http://www.svxlink.org/doc/man/man1/svxlink.1.html[Documentation for svxlink binary] (check your install manual for latest additions)
+* http://www.svxlink.org/doc/man/man5/svxlink.conf.5.html[Documentation for svxlink.conf] (check your install manual for latest additions)
+
 The default configuration file for SvxLink is /etc/svxlink/svxlink.conf. Module
 configuration files are placed under /etc/svxlink/svxlink.d. Edit the
 configuration files to your liking.
