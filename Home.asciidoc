@@ -28,8 +28,8 @@ as a link. For the latter, use the SvxLink Server.
  * link:ConfigExamples[ConfigExamples] -- Examples of how to configure specific setups
  * link:SystemExamples[SystemExamples] -- Examples of different system setups that people out there are using
  * link:DeveloperDocumentation[DeveloperDocumentation] -- Information for developers and modders
+ * link:Contributing[Contributing] -- Have a look here if you want to contribute to the project
  * link:GettingSupport[GettingSupport] -- How to get support, report bugs and submit feature requests
  * link:ExternalLinks[ExternalLinks] -- Some useful external links
- * link:Contributing[Contributing] -- Have a look here if you want to contribute to the project
  * https://sourceforge.net/projects/svxlink/files/sounds/[Soundclip Downloads] -- The SourceForge download page for SvxLink Server soundclips
  * link:http://sourceforge.net/projects/svxlink/[SourceForge Summary] -- The SourceForge summary page
