@@ -230,17 +230,18 @@ for SvxLink have been generated using the
 link:https://acapela-box.com/AcaBox/index.php[Acapela Box] online speech
 synthesizer. This is a commercial service though.
 
-Further configuration information can be found in the manual page
-link:http://svxlink.org/doc/man/man5/svxlink.conf.5.html[svxlink.conf].
-There also are manual pages for the
-link:http://svxlink.org/doc/man/man1/svxlink.1.html[svxlink application] and its modules
-(link:http://svxlink.org/doc/man/man5/ModuleHelp.conf.5.html[ModuleHelp],
-link:http://svxlink.org/doc/man/man5/ModuleParrot.conf.5.html[ModuleParrot],
-link:http://svxlink.org/doc/man/man5/ModuleEchoLink.conf.5.html[ModuleEchoLink],
-link:http://svxlink.org/doc/man/man5/ModuleTclVoiceMail.conf.5.html[ModuleTclVoiceMail],
-link:http://svxlink.org/doc/man/man5/ModuleDtmfRepeater.conf.5.html[ModuleDtmfRepeater],
-link:http://svxlink.org/doc/man/man5/ModulePropagationMonitor.conf.5.html[ModulePropagationMonitor],
-link:http://svxlink.org/doc/man/man5/ModuleSelCallEnc.conf.5.html[ModuleSelCallEnc]).
+Further configuration information can be found in these manual pages
+link: (check your installed manual for latest additions though)
+* http://svxlink.org/doc/man/man5/svxlink.conf.5.html[svxlink.conf] 
+* http://svxlink.org/doc/man/man1/svxlink.1.html[svxlink application] 
+modules:
+* link:http://svxlink.org/doc/man/man5/ModuleHelp.conf.5.html[ModuleHelp]
+* link:http://svxlink.org/doc/man/man5/ModuleParrot.conf.5.html[ModuleParrot]
+* link:http://svxlink.org/doc/man/man5/ModuleEchoLink.conf.5.html[ModuleEchoLink]
+* link:http://svxlink.org/doc/man/man5/ModuleTclVoiceMail.conf.5.html[ModuleTclVoiceMail]
+* link:http://svxlink.org/doc/man/man5/ModuleDtmfRepeater.conf.5.html[ModuleDtmfRepeater]
+* link:http://svxlink.org/doc/man/man5/ModulePropagationMonitor.conf.5.html[ModulePropagationMonitor]
+* link:http://svxlink.org/doc/man/man5/ModuleSelCallEnc.conf.5.html[ModuleSelCallEnc]
 
 To set up a remote receiver, have a look at the
 link:http://svxlink.org/doc/man/man1/remotetrx.1.html[remotetrx]
