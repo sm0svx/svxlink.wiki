@@ -5,6 +5,6 @@
 == System examples ==
 This page contain a list of examples of how people are actually using link:SvxLink[SvxLink]. This can give you an idea of how you can use link:SvxLink[SvxLink]. Add your own example here if you feel you have a setup that is not listed here.
 
- * https://github.com/sm0svx/svxlink/wiki/Svxlink-remote-access-without-a-fixed-public-ip-address[Svxlink remote access without a fixed public ip address eg 3G 4G internet]
+ * https://github.com/sm0svx/svxlink/wiki/Svxlink-remote-access-without-a-fixed-public-ip-address-eg-3G-4G-internet[Svxlink remote access without a fixed public ip address eg 3G 4G internet]
 
  * SM0SVX-L -- A pretty standard simplex node with remote receivers linked in via TCP/IP and link:LinkWithLocalMicAndSpeaker[local microphone/speaker] for sysop QSO:s.
