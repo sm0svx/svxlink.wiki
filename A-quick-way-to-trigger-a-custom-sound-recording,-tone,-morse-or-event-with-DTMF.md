@@ -7,6 +7,13 @@ In tcl file change `dtmf_cmd_received` function as so :
 
 
 ```
+#
+# Executed when a DTMF command has been received
+#   cmd - The command
+#
+# Return 1 to hide the command from further processing is SvxLink or
+# return 0 to make SvxLink continue processing as normal.
+#
 proc dtmf_cmd_received {cmd} {
   return [Logic::dtmf_cmd_received $cmd];
 }
