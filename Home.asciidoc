@@ -24,7 +24,7 @@ as a link. For the latter, use the SvxLink Server.
  * link:ScreenShots[ScreenShots] -- Some project screen shots
  * link:InstallationInstructions[InstallationInstructions] -- How to install the applications in the SvxLink project
  * link:SvxLinkServerUserDocs[SvxLinkServerUserDocs] -- Usage documentation for the SvxLink Server
- * link:DeveloperDocumentation[DeveloperDocumentation] -- Information for developers
+ * link:DeveloperDocumentation[DeveloperDocumentation] -- Information for developers and modders
  * link:QtelUserDocs[QtelUserDocs] -- Usage documentation for the Qtel application
  * link:GettingSupport[GettingSupport] -- How to get support, report bugs and submit feature requests
  * link:ExternalLinks[ExternalLinks] -- Some useful external links
