@@ -1,4 +1,4 @@
-DTMF will only be interpreted by logic/s that get it from their receiver section definition in svxlink.conf, and not from audio received via a linked logic.
+DTMF (internal decoder) will only be interpreted by logic/s that get it from their receiver audio device in svxlink.conf, and not from audio received via a linked logic.
 
 It seems this is due to linked logic audio being injected after the 'internal' dtmf decoder.
 
