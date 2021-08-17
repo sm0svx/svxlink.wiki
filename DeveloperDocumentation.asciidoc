@@ -20,8 +20,8 @@ below.
 
 === Core documentation ===
 
-* http://www.svxlink.org/doc/man/man1/svxlink.1.html[Documentation for svxlink binary]
-* http://www.svxlink.org/doc/man/man5/svxlink.conf.5.html[Documentation for svxlink.conf]
+* http://www.svxlink.org/doc/man/man1/svxlink.1.html[Documentation for svxlink binary] (check your install manual for latest)
+* http://www.svxlink.org/doc/man/man5/svxlink.conf.5.html[Documentation for svxlink.conf] (check your install manual for latest)
 * https://github.com/sm0svx/svxlink/wiki/Logic-Type-options[Documentation for Logic Types]
 * https://github.com/sm0svx/svxlink/wiki/Testing-DTMF-input-via-keyboard[Documentation for Testing DTMF via keyboard]
 * https://github.com/sm0svx/svxlink/wiki/Identification-Documentation[Documentation for Identifications]
