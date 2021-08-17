@@ -26,6 +26,7 @@ below.
 * https://github.com/sm0svx/svxlink/wiki/Testing-DTMF-input-via-keyboard[Documentation for Testing DTMF via keyboard]
 * https://github.com/sm0svx/svxlink/wiki/Identification-Documentation[Documentation for Identifications]
 * https://github.com/sm0svx/svxlink/wiki/Events-Handling-System[Documentation for the Event Handling System]
+* https://github.com/sm0svx/svxlink/wiki/How-to-trigger-a-custom-sound-recording,-tone,-morse-or-event-with-DTMF,-tone,-morse-or-event-with-DTMF[How to trigger a custom sound recording, tone, morse or event with DTMF]
 
 === Library documentation ===
 
