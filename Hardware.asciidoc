@@ -4,7 +4,8 @@ This page contains some information on different hardware for interfacing audio,
 Integrated Controller Systems::
 https://ics-ctrl.com/ Manufacture (and sell online) Raspberry Pi based controllers that are compatible with Open Repeater web interface for svxlink.
 
-Open Repeater - DIY, Kit & Complete options.
+Open Repeater::
+DIY, Kit & Complete options.
 https://openrepeater.com/hardware
 
 S56AL interface v2 RPi::
