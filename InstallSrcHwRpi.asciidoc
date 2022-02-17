@@ -2,7 +2,7 @@
 :hash: &#35;
 
 [[RaspberryPi]]
-== Raspberry Pi ==
+== Install SvxLink from source on Raspberry Pi ==
 
 This is a quick instruction on how to install svxlink from source code. 
 
