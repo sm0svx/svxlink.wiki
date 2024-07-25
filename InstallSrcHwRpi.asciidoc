@@ -64,8 +64,8 @@ The latest pre-release software  has a new package dependency libssl-dev. It is 
   
   sudo apt install libssl-dev
   
-  git pull
   cd svxlink/src/build
+  git pull
   make -j4
   make doc
   sudo make install
@@ -75,4 +75,4 @@ The latest pre-release software  has a new package dependency libssl-dev. It is 
 
 Check if the node was started correctly without issues.
 
-  tail -f -n 100 /var/log/svxlink
+  tail -F -n 100 /var/log/svxlink
