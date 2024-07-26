@@ -60,7 +60,7 @@ TODO
 
 *2024-07-25:*
 
-The latest pre-release software  has a new package dependency libssl-dev. It is also recommended to add an additional parameter in svxlink.conf CERT_EMAIL=sysop1@example.com,sysop1@example.com in ReflectorLogic section.
+The latest pre-release software  has a new package dependency libssl-dev. It is also recommended to add an additional parameter in svxlink.conf CERT_EMAIL=sysop1@example.com,sysop2@example.com in ReflectorLogic section.
   
   sudo apt install libssl-dev
   
