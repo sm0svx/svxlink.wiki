@@ -58,11 +58,13 @@ TODO
 
 ## Upgrade to the latest pre-release
 
-*2024-07-25:*
+*2024-10-04:*
 
 The latest pre-release software  has a new package dependency libssl-dev. It is also recommended to add an additional parameter in svxlink.conf CERT_EMAIL=sysop1@example.com,sysop2@example.com in ReflectorLogic section.
+
+If you want to use the LADSPA PLUGIN you also need the ladspa-sdk package
   
-  sudo apt install libssl-dev
+  sudo apt install libssl-dev ladspa-sdk
   
   cd svxlink/src/build
   git pull
