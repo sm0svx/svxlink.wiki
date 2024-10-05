@@ -10,7 +10,11 @@ In the Tx section in svxlink.conf add the configuration parameter LADSPA_PLUGINS
 
 Examples:
 
+```
+[Tx1]
 LADSPA_PLUGINS=@Tx1_Compressor
+
+
 [Tx1_Compressor]
 LABEL=tap_dynamics_m
 Attack=4============
@@ -18,3 +22,4 @@ Release=500
 Offset_Gain=15
 Makeup_Gain=15
 Function=13
+```
