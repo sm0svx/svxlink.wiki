@@ -17,7 +17,7 @@ LADSPA_PLUGINS=@Tx1_Compressor
 
 [Tx1_Compressor]
 LABEL=tap_dynamics_m
-Attack=4============
+Attack=4
 Release=500
 Offset_Gain=15
 Makeup_Gain=15
