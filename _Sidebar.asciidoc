@@ -9,5 +9,5 @@ link:DeveloperDocumentation[Developer Documentation] +
 link:GettingSupport[Getting Support] +
 link:ExternalLinks[External Links] +
 link:SystemExamples[System Examples] +
-link:ConfigExamples[Config Examples] +
+link:ConfigurationExamples[Configuration Examples] +
 link:Contributing[] +
