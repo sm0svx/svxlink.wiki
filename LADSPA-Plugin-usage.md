@@ -12,7 +12,7 @@ Examples:
 
 ```
 [Tx1]
-LADSPA_PLUGINS=@Tx1_Compressor
+LADSPA_PLUGINS=hpf:1000,@Tx1_Compressor
 
 
 [Tx1_Compressor]
