@@ -23,3 +23,5 @@ Offset_Gain=15
 Makeup_Gain=15
 Function=13
 ```
+
+[Information about TAP Dynamics](https://tomscii.sig7.se/tap-plugins/ladspa/dynamics.html)
