@@ -98,6 +98,12 @@ sudo make install
 sudo ldconfig
 ....
 
+If you don't need Qtel, just the SvxLink server (e. g. on a headless computer), add the following option to the cmake command:
+[listing]
+....
+-DUSE-QT=off
+....
+
 If you are going to run the SvxLink server, unpack the sound files at a good
 location. The normal location for sound files is /usr/share/svxlink/sounds/.
 As user root, run the commands below. Adapt the commands to your needs by
