@@ -3,6 +3,7 @@
 
 This is a quick instruction on how to install svxlink from source code. 
 
+**First install Raspberry Pi OS Lite (32bit).**
 
 ### Configure some Raspberry stuff (optional)
   sudo raspi-config
