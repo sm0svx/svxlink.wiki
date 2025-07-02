@@ -64,6 +64,16 @@ TODO
 
 ## Upgrade to the latest pre-release
 
+  cd svxlink/src/build
+  git pull
+  git checkout master
+
+  make -j4 all doc package
+
+The packaging tool (cpack) will generate a file named with the version and commit. Example: svxlink-25.05.1.9.g928cd878-Linux.deb 
+
+  sudo dpkg -i svxlink-25.05.1.9.g928cd878-Linux.deb 
+
   sudo systemctl restart svxlink
 
 Check if the node was started correctly without issues.
