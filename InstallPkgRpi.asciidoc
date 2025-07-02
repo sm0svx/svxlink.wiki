@@ -19,7 +19,7 @@ This is a quick instruction on how to install svxlink from source code. The SvxL
   git clone http://github.com/sm0svx/svxlink.git
   git checkout 25.05.1
 
-This selects the SvxLink release 25.05.1. Choose other release if needed. If no specific release is checked out, "master" will be default. The master branch should be considered as pre-release and sometimes less tested and documented.
+The "git checkout" command selects the SvxLink release 25.05.1. Choose other release if needed. If no specific release is checked out, "master" will be default. The master branch should be considered as pre-release and sometimes less tested and documented.
 
   mkdir svxlink/src/build
   cd svxlink/src/build
