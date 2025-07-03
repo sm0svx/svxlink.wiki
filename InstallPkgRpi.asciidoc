@@ -93,3 +93,8 @@ Create directories in /etc/svxlink/ to store local sound files and modified TCL-
 
   cd /usr/share/svxlink/sounds/
   sudo ln -s ../../../../etc/svxlink/local-sounds.d/ local
+
+## Backup configuration files
+
+Make a backup of all files under /etc/svxlink/
+
