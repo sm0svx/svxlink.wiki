@@ -79,3 +79,17 @@ The packaging tool (cpack) will generate a file named with the version and commi
 Check if the node was started correctly without issues.
 
   tail -F -n 100 /var/log/svxlink
+
+### Modifying the Events handling system and sounds
+
+Create directories in /etc/svxlink/ to store local sound files and modified TCL-files for the events system.
+
+  cd /etc/svxlink/
+  sudo mkdir local-events.d
+  sudo mkdir local-sounds.d
+  
+  cd /usr/share/svxlink/events.d/
+  sudo ln -s ../../../../etc/svxlink/local-events.d/ local
+
+  cd /usr/share/svxlink/sounds/
+  sudo ln -s ../../../../etc/svxlink/local-sounds.d/ local
