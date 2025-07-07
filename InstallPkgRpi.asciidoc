@@ -153,7 +153,7 @@ Stop SvxLink by pressing ctrl-c.
 *If the volume is too low, use alsamixer to increase the volume.*
 
 
-## GPIO Configuration
+== GPIO Configuration
 
 TODO
 
@@ -166,6 +166,10 @@ TODO
 === Start and stop Svxlink
   sudo systemctl start svxlink
   sudo systemctl stop svxlink
+
+=== Manual for SvxLink configuration
+
+  man svxlink.conf
 
 === Monitor logfile
   tail -f /var/log/svxlink
