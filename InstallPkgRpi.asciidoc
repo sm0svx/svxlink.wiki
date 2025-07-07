@@ -59,6 +59,17 @@ English:
 
 == SvxLink is now installed!
 
+== Commands to start and stop SvxLink
+
+=== Start SvxLink now and always after reboot
+  sudo systemctl enable --now svxlink
+
+=== Start and stop Svxlink
+  sudo systemctl start svxlink
+  sudo systemctl stop svxlink
+
+=== Monitor logfile
+  tail -f /var/log/svxlink
 
 
 == Basic test of the SvxLink Installation
@@ -117,23 +128,40 @@ SvxLink is normally started from the start script, but as a test it can be start
 
 Enter *# on the keyboard, and you should hear your SimplexLogic identify itself in the speakers.
 
+  SvxLink v1.9.1@25.05.1 Copyright (C) 2003-2025 Tobias Blomberg / SM0SVX
+  SvxLink comes with ABSOLUTELY NO WARRANTY. This is free software, and you are 
+  welcome to redistribute it in accordance with the terms and conditions in the
+  GNU GPL (General Public License) version 2 or later.
+  Using configuration file: /etc/svxlink/svxlink.conf
+  --- Using sample rate 48000Hz
+  Starting logic: SimplexLogic
+          Found plugin: /usr/lib/arm-linux-gnueabihf/svxlink/SimplexLogic.so
+  SimplexLogic: Loading RX "NONE"
+  SimplexLogic: Loading TX "Tx1"
+  SimplexLogic: Loading module "ModuleHelp"
+          Found /usr/lib/arm-linux-gnueabihf/svxlink/ModuleHelp.so
+          Module Help v1.0.0@25.05.1 starting...
+  SimplexLogic: Loading module "ModuleParrot"
+          Found /usr/lib/arm-linux-gnueabihf/svxlink/ModuleParrot.so
+          Module Parrot v1.1.1@25.05.1 starting...
+  SimplexLogic: Loading module "ModuleEchoLink"
+          Found /usr/lib/arm-linux-gnueabihf/svxlink/ModuleEchoLink.so
+          Module EchoLink v1.6.0@25.05.1 starting...
+  *** ERROR: Please set the EchoLink callsign (ModuleEchoLink/CALLSIGN) to a real callsign
+  *** ERROR: Initialization failed for module ModuleEchoLink in logic SimplexLogic
+  SimplexLogic: Loading module "ModuleTclVoiceMail"
+          Found /usr/lib/arm-linux-gnueabihf/svxlink/ModuleTcl.so
+          Module Tcl v1.0.1@25.05.1 starting...
+  SimplexLogic: Event handler script successfully loaded.
   SimplexLogic: digit=*
   SimplexLogic: digit=#
   Tx1: Turning the transmitter ON
   Tx1: Turning the transmitter OFF
 
-Stop SvxLink by pressing ctrl-c. If the volume is too low, use alsamixer to increase the volume.
+Stop SvxLink by pressing ctrl-c.
 
+*If the volume is too low, use alsamixer to increase the volume.*
 
-### Start SvxLink now and always after reboot
-  sudo systemctl enable --now svxlink
-
-### Start and stop Svxlink
-  sudo systemctl start svxlink
-  sudo systemctl stop svxlink
-
-### Monitor logfile
-  tail -f /var/log/svxlink
 
 ## GPIO Configuration
 
