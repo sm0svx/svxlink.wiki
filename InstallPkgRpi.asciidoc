@@ -54,7 +54,12 @@ English:
 
 == Basic test of the SvxLink Installation
 
-It is now time to do some basic tests of the SvxLink installation. Do NOT connect any extra USB-sound card, just connect a speaker to the 3.5mm audio output. The Speaker will be our TX. Since the Raspberry does not have a Microphone input, we need to disable the default RX (RX=NONE).
+It is now time to do some basic tests of the SvxLink installation. You need to connect a sound card and identify the soundcard device name.
+
+  arecord -L
+
+
+
 
 Edit the main SvxLink configuration file:
 
