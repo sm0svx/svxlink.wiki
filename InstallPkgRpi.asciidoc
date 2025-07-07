@@ -150,7 +150,7 @@ Enter *# on the keyboard, and you should hear your SimplexLogic identify itself 
 
 Stop SvxLink by pressing ctrl-c.
 
-*If the volume is too low, use alsamixer to increase the volume. *Guide how-to use the  https://blokas.io/pisound-micro/docs/alsa-mixer/[Alsamixer].
+*If the volume is too low, use alsamixer to increase the volume.* Guide how-to use the  https://blokas.io/pisound-micro/docs/alsa-mixer/[Alsamixer].
 
 
 == GPIO Configuration
