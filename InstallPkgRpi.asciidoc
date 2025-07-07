@@ -13,10 +13,10 @@ https://www.raspberrypi.com/software/[https://www.raspberrypi.com/software/]
   sudo apt update
   sudo apt install g++ cmake make libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt20-dev libspeex-dev libasound2-dev libopus-dev librtlsdr-dev doxygen groff alsa-utils vorbis-tools curl libcurl4-openssl-dev git rtl-sdr libcurl4-openssl-dev cmake libjsoncpp-dev libgpiod-dev libssl-dev ladspa-sdk
 
-### Create svxlink user and add to groups
+=== Create svxlink user and add to groups
   sudo useradd -rG audio,plugdev,gpio,dialout svxlink
 
-### Download the software from Github, generate and install a package
+=== Download the software from Github, generate and install a package
 
   git clone http://github.com/sm0svx/svxlink.git
   git checkout 25.05.1
@@ -34,7 +34,7 @@ The packaging tool (cpack) will generate a file named with the version you downl
 
   sudo dpkg -i svxlink-25.05.1-Linux.deb
   
-### Download Sounds
+=== Download Sounds
 
 Swedish:
 
@@ -56,6 +56,8 @@ English:
 
 It is now time to do some basic tests of the SvxLink installation. You need to connect a sound card and identify the soundcard device name. Then update the configuration file (/etc/svxlink/svxlink.conf) 
 
+=== Find the correct sound device
+
   arecord -L
 
 Example printout:  
@@ -76,7 +78,7 @@ Example printout:
       USB PnP Sound Device, USB Audio
       Direct sample snooping device
 
-Edit the main SvxLink configuration file:
+=== Edit the main SvxLink configuration file:
 
   sudo nano /etc/svxlink/svxlink.conf
 
@@ -98,12 +100,20 @@ In the Tx1 section, change the AUDIO_DEV to your audio device from the "arecord 
   AUDIO_CHANNEL=0
   #AUDIO_DEV_KEEP_OPEN=0
 
+=== Connect a speaker/headphones to the 3.5mm audio output to simulate a transmitter
 
 SvxLink is normally started from the a start script, but as a test it can be started on the command prompt. We start the program as the svxlink user. You will see some errors on missing configuration for echolink, this can be configured later.
 
   sudo -u svxlink svxlink
 
+Enter *# on the keyboard, and you should hear your SimplexLogic identify itself in the speakers.
 
+  SimplexLogic: digit=*
+  SimplexLogic: digit=#
+  Tx1: Turning the transmitter ON
+  Tx1: Turning the transmitter OFF
+
+Stop SvxLink by pressing ctrl-c. If the volume is too low, use alsamixer to increase the volume.
 
 
 ### Start SvxLink now and always after reboot
