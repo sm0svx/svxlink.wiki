@@ -53,7 +53,7 @@ English:
   sudo tar xvjf svxlink-sounds-en_US-heather-16k-24.02.tar.bz2
   sudo ln -s en_US-heather-16k en_US
 
-*SvxLink is now installed!*
+== SvxLink is now installed!
 
 
 
