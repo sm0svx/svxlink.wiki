@@ -58,6 +58,7 @@ It is now time to do some basic tests of the SvxLink installation. You need to c
 
   arecord -L
 
+![arecord-L](https://github.com/user-attachments/assets/cfead72a-4660-4dbf-bc8c-87a314c179c6)
 
 
 
