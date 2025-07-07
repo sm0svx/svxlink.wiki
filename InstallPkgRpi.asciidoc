@@ -150,13 +150,14 @@ Enter *# on the keyboard, and you should hear your SimplexLogic identify itself 
 
 Stop SvxLink by pressing ctrl-c.
 
-*If the volume is too low, use alsamixer to increase the volume.*
+*If the volume is too low, use alsamixer to increase the volume. *Guide how-to use the  https://blokas.io/pisound-micro/docs/alsa-mixer/[Alsamixer].
 
 
 == GPIO Configuration
 
 TODO
 
+== Audio calibration
 
 == Commands to start and stop SvxLink
 
@@ -175,7 +176,7 @@ TODO
   tail -f /var/log/svxlink
 
 
-## Upgrade to the latest pre-release
+== Upgrade to the latest pre-release
 
   cd svxlink/src/build
   git pull
@@ -195,9 +196,9 @@ Check if the node was started correctly without issues.
 
   tail -F -n 100 /var/log/svxlink
 
-### Modifying the Events handling system and sounds
+== Modifying the Events handling system and sounds
 
-Create directories in /etc/svxlink/ to store local sound files and modified TCL-files for the events system.
+If you want to make your own modifications of sounds and TCL-files for the event system, create directories in /etc/svxlink/ to store your own modifications.
 
   cd /etc/svxlink/
   sudo mkdir local-events.d
