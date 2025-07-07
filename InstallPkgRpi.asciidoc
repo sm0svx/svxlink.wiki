@@ -19,6 +19,7 @@ https://www.raspberrypi.com/software/[https://www.raspberrypi.com/software/]
 === Download the software from Github, generate and install a package
 
   git clone http://github.com/sm0svx/svxlink.git
+  cd svxlink
   git checkout 25.05.1
 
 The "git checkout" command selects the SvxLink release 25.05.1. Choose other release if needed. If no specific release is checked out, "master" will be default. The master branch should be considered as pre-release and sometimes less tested and documented.
@@ -102,7 +103,7 @@ In the Tx1 section, change the AUDIO_DEV to your audio device from the "arecord 
 
 === Connect a speaker/headphones to the 3.5mm audio output to simulate a transmitter
 
-SvxLink is normally started from the a start script, but as a test it can be started on the command prompt. We start the program as the svxlink user. You will see some errors on missing configuration for echolink, this can be configured later.
+SvxLink is normally started from the start script, but as a test it can be started on the command prompt. We start the program as the svxlink user. You will see some errors on missing configuration for echolink, this can be configured later.
 
   sudo -u svxlink svxlink
 
