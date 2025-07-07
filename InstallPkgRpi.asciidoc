@@ -172,7 +172,7 @@ The audio coming from the receiver needs to be adjusted in several steps.
 === Procedure
 
 * Connect un-squelched audio with noise from the receiver to the sound card INPUT (MIC or LINE IN), 
-* In the Rx1 section, configure AUDIO_DEV and AUDIO_CHANNEL settings in /etc/svxlink/svxlink.conf
+* In the Rx1 section in /etc/svxlink/svxlink.conf, configure AUDIO_DEV and AUDIO_CHANNEL settings.
 * Open two terminal windows: one for devcal and one to adjust the alsamixer
 * Start devcal -r /etc/svxlink/svxlink.conf Rx1
 * Adjust the CAPTURE device in the alsamixer to a level were no DISTORTION DETECTED is seen in devcal. (PREAMP parameter should be set to 0).
@@ -185,24 +185,30 @@ The audio coming from the receiver needs to be adjusted in several steps.
   man devcal
   man siglevdetcal
 
-== Commands to start and stop SvxLink
+== Audio calibration of the Transmitter (Tx1) (To be improved)
 
-=== Start SvxLink now and always after reboot
+Follow the suggested method in devcal manual, using RTL dongle as measurement receiver.
+
+  man devcal
+
+= Commands to start and stop SvxLink
+
+== Start SvxLink now and always after reboot
   sudo systemctl enable --now svxlink
 
-=== Start and stop Svxlink
+== Start and stop Svxlink
   sudo systemctl start svxlink
   sudo systemctl stop svxlink
 
-=== Manual for SvxLink configuration
+== Manual for SvxLink configuration
 
   man svxlink.conf
 
-=== Monitor logfile
+== Monitor logfile
   tail -f /var/log/svxlink
 
 
-== Upgrade to the latest pre-release
+= Upgrade to the latest pre-release
 
   cd svxlink/src/build
   git pull
@@ -236,7 +242,7 @@ If you want to make your own modifications of sounds and TCL-files for the event
   cd /usr/share/svxlink/sounds/
   sudo ln -s ../../../../etc/svxlink/local-sounds.d/ local
 
-## Backup configuration files
+-- Backup configuration files
 
 Make a backup of all files under /etc/svxlink/
 
