@@ -54,19 +54,33 @@ English:
 
 == Basic test of the SvxLink Installation
 
-It is now time to do some basic tests of the SvxLink installation. You need to connect a sound card and identify the soundcard device name.
+It is now time to do some basic tests of the SvxLink installation. You need to connect a sound card and identify the soundcard device name. Then update the configuration file (/etc/svxlink/svxlink.conf) 
 
   arecord -L
 
-![arecord-L](https://github.com/user-attachments/assets/cfead72a-4660-4dbf-bc8c-87a314c179c6)
+Example printout:  
 
-image::arecord-L[Screenshot]
+  hw:CARD=Device,DEV=0
+      USB PnP Sound Device, USB Audio
+      Direct hardware device without any conversions
+  plughw:CARD=Device,DEV=0
+      USB PnP Sound Device, USB Audio
+      Hardware device with all software conversions
+  sysdefault:CARD=Device
+      USB PnP Sound Device, USB Audio
+      Default Audio Device
+  front:CARD=Device,DEV=0
+      USB PnP Sound Device, USB Audio
+      Front output / input
+  dsnoop:CARD=Device,DEV=0
+      USB PnP Sound Device, USB Audio
+      Direct sample snooping device
 
 Edit the main SvxLink configuration file:
 
   sudo nano /etc/svxlink/svxlink.conf
 
-In the SimplexLogic section, change the RX to NONE, and set your CALLSIGN.
+In the SimplexLogic section, change the RX to NONE, and set your CALLSIGN. 
 
   [SimplexLogic]
   TYPE=Simplex
@@ -74,6 +88,16 @@ In the SimplexLogic section, change the RX to NONE, and set your CALLSIGN.
   TX=Tx1
   MODULES=ModuleHelp,ModuleParrot,ModuleEchoLink,ModuleTclVoiceMail
   CALLSIGN=SK3W
+
+In the Tx1 section, change the AUDIO_DEV to your audio device from the "arecord -L" printout.
+
+  [Tx1]
+  TYPE=Local
+  TX_ID=T
+  AUDIO_DEV=alsa:plughw:CARD=Device,DEV=0
+  AUDIO_CHANNEL=0
+  #AUDIO_DEV_KEEP_OPEN=0
+
 
 SvxLink is normally started from the a start script, but as a test it can be started on the command prompt. We start the program as the svxlink user. You will see some errors on missing configuration for echolink, this can be configured later.
 
