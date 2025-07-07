@@ -72,7 +72,7 @@ English:
   tail -f /var/log/svxlink
 
 
-== Basic test of the SvxLink Installation
+== Basic test of the SvxLink installation
 
 It is now time to do some basic tests of the SvxLink installation. You need to connect a sound card and identify the soundcard device name. Then update the configuration file (/etc/svxlink/svxlink.conf) 
 
