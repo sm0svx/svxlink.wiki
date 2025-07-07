@@ -90,7 +90,7 @@ Example printout:
 
   sudo nano /etc/svxlink/svxlink.conf
 
-In the SimplexLogic section, change the RX to NONE, and set your CALLSIGN. 
+In the SimplexLogic section, change the *RX to NONE*, and set your *CALLSIGN*. 
 
   [SimplexLogic]
   TYPE=Simplex
