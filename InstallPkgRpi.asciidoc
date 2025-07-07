@@ -16,7 +16,7 @@ https://www.raspberrypi.com/software/[https://www.raspberrypi.com/software/]
 === Create svxlink user and add to groups
   sudo useradd -rG audio,plugdev,gpio,dialout svxlink
 
-=== Download the software from Github, generate and install a package
+=== Download the software from Github and generate a package (.deb)
 
   git clone http://github.com/sm0svx/svxlink.git
   cd svxlink
@@ -30,6 +30,8 @@ The "git checkout" command selects the SvxLink release 25.05.1. Choose other rel
   cmake -DUSE_QT=OFF -DCMAKE_INSTALL_PREFIX=/usr -DSYSCONF_INSTALL_DIR=/etc -DLOCAL_STATE_DIR=/var -DWITH_SYSTEMD=ON -DCPACK_GENERATOR=DEB ..
   
   make -j4 all doc package
+
+=== Install the package
 
 The packaging tool (cpack) will generate a file named with the version you downloaded. Example: svxlink-25.05.1-Linux.deb
 
@@ -52,6 +54,8 @@ English:
   sudo ln -s en_US-heather-16k en_US
 
 *SvxLink is now installed!*
+
+
 
 == Basic test of the SvxLink Installation
 
