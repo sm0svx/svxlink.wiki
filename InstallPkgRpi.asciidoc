@@ -175,7 +175,9 @@ TODO
 
   make -j4 all doc package
 
-The packaging tool (cpack) will generate a file named with the version and commit. Example: svxlink-25.05.1.9.g928cd878-Linux.deb 
+The packaging tool (cpack) will generate a file named with the version and commit. 
+
+*Example:* svxlink-25.05.1.9.g928cd878-Linux.deb 
 
   sudo dpkg -i svxlink-25.05.1.9.g928cd878-Linux.deb 
 
