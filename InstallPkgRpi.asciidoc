@@ -59,18 +59,6 @@ English:
 
 == SvxLink is now installed!
 
-== Commands to start and stop SvxLink
-
-=== Start SvxLink now and always after reboot
-  sudo systemctl enable --now svxlink
-
-=== Start and stop Svxlink
-  sudo systemctl start svxlink
-  sudo systemctl stop svxlink
-
-=== Monitor logfile
-  tail -f /var/log/svxlink
-
 
 == Basic test of the SvxLink installation
 
@@ -168,6 +156,20 @@ Stop SvxLink by pressing ctrl-c.
 ## GPIO Configuration
 
 TODO
+
+
+== Commands to start and stop SvxLink
+
+=== Start SvxLink now and always after reboot
+  sudo systemctl enable --now svxlink
+
+=== Start and stop Svxlink
+  sudo systemctl start svxlink
+  sudo systemctl stop svxlink
+
+=== Monitor logfile
+  tail -f /var/log/svxlink
+
 
 ## Upgrade to the latest pre-release
 
