@@ -111,7 +111,9 @@ In the SimplexLogic section, change the RX to NONE, and set your CALLSIGN.
   MODULES=ModuleHelp,ModuleParrot,ModuleEchoLink,ModuleTclVoiceMail
   CALLSIGN=SK3W
 
-In the Tx1 section, change the AUDIO_DEV to your audio device from the "arecord -L" printout. *Note:* add alsa: in front of the device name.
+In the Tx1 section, change the AUDIO_DEV to your audio device from the "arecord -L" printout.
+
+*Example:*   _AUDIO_DEV=alsa:plughw:CARD=Device,DEV=0_
 
   [Tx1]
   TYPE=Local
