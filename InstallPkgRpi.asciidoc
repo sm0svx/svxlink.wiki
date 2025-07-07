@@ -157,7 +157,33 @@ Stop SvxLink by pressing ctrl-c.
 
 TODO
 
-== Audio calibration
+= Audio calibration
+
+Both the Tx (Transmitter) and the RX (Receiver) audio levels need to be calibrated. Please use the calibration tool *devcal* provided with SvxLink.
+
+== Audio calibration of the Receiver (Rx1)
+
+The audio coming from the receiver needs to be adjusted in several steps.
+
+. Adjust the maximum level coming into the sound card, to not create distortion. (devcal)
+. Adjust the received deviation based on a signal generator or transmitter with a known calibration. (devcal)
+. Adjust the SvxLink signal level detector, used for the SIGLEV squelch or a Voter. (siglevdetcal)
+
+=== Procedure
+
+* Connect un-squelched audio with noise from the receiver to the sound card INPUT (MIC or LINE IN), 
+* In the Rx1 section, configure AUDIO_DEV and AUDIO_CHANNEL settings in /etc/svxlink/svxlink.conf
+* Open two terminal windows: one for devcal and one to adjust the alsamixer
+* Start devcal -r /etc/svxlink/svxlink.conf Rx1
+* Adjust the CAPTURE device in the alsamixer to a level were no DISTORTION DETECTED is seen in devcal. (PREAMP parameter should be set to 0).
+* Turn off the PEAK_METER (PEAK_METER=0) in the Rx1 section in svxlink.conf. Maximum level is now set! (Don't touch alsamixer after this)
+* Start devcal with parameters matching the known signal source, example: devcal  -r -f1750 -d3200 /etc/svxlink/svxlink.conf Rx1
+* Adjust the PREAMP using + or - until the "Tone dev" matches the expected deviation.
+* Set the PREAMP value in the Rx1 section in svxlink.conf
+* Use the siglevdetcal utility to calibrate the signal level detector: siglevdetcal /etc/svxlink/svxlink.conf Rx1
+
+  man devcal
+  man siglevdetcal
 
 == Commands to start and stop SvxLink
 
