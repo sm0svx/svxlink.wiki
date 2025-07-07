@@ -1,6 +1,10 @@
 = Install SvxLink from source on Raspberry Pi
 
-This is a quick instruction on how to install svxlink from source code. The SvxLink source code is downloaded from Github and then a package is built and installed by dpkg, the package manager for Debian.
+This is a quick instruction on how to install svxlink from source code.
+
+* The SvxLink source code is downloaded from Github and then a package is built and installed by dpkg, the package manager for Debian.
+* Installation of Sound files
+* Basic test of the SvxLink installation with a speaker as TX (Transmitter)
 
 == First install Raspberry Pi OS Lite (32bit).
 
