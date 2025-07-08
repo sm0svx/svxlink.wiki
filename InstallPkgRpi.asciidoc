@@ -7,14 +7,17 @@ This is a quick instruction on how to install svxlink from source code.
 * Basic test of the SvxLink installation with a speaker as TX (Transmitter)
 * Audio calibration
 
-== First install Raspberry Pi OS Lite (32bit).
+== Prepare the Raspberry Pi: Install Raspberry Pi OS Lite (32bit) without Desktop.
 
 https://www.raspberrypi.com/software/[https://www.raspberrypi.com/software/]
 
 === Configure some Raspberry stuff (optional)
   sudo raspi-config
 
-== Install packages needed (2025-07-07: Verified on version 12 (bookworm))
+== Install packages needed for SvxLink
+
+This list is verified on Rapberry Pi OS is verified on debian version 12 (bookworm) (2025-07-07)
+
   sudo apt update
   sudo apt install g++ cmake make libsigc++-2.0-dev libgsm1-dev libpopt-dev tcl-dev libgcrypt20-dev libspeex-dev libasound2-dev libopus-dev librtlsdr-dev doxygen groff alsa-utils vorbis-tools curl libcurl4-openssl-dev git rtl-sdr libcurl4-openssl-dev cmake libjsoncpp-dev libgpiod-dev libssl-dev ladspa-sdk
 
@@ -152,7 +155,6 @@ Enter *# on the keyboard, and you should hear your SimplexLogic identify itself 
 Stop SvxLink by pressing ctrl-c.
 
 *If the volume is too low, use alsamixer to increase the volume.* Guide how-to use the  https://blokas.io/pisound-micro/docs/alsa-mixer/[Alsamixer].
-
 
 == GPIO Configuration
 
