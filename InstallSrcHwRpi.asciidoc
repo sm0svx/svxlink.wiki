@@ -6,6 +6,9 @@ This is an instruction on how to install SvxLink server on a Raspberry Pi.  *The
 * Installation of Sound files
 * Basic test of the SvxLink installation with a speaker as TX (Transmitter) (no radio)
 * Audio calibration with radio connected
+* For additional configuration and modifications, see the link:InstallationInstructions[InstallationInstructions] or the man pages after you have installed svxlink on your Raspberry Pi.
+
+  man svxlink.conf
 
 == Prepare the Raspberry Pi: Install Raspberry Pi OS Lite (32bit) without Desktop.
 
