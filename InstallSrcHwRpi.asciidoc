@@ -1,4 +1,4 @@
-= Install SvxLink on Raspberry Pi
+= Installation instruction for SvxLink on Raspberry Pi
 
 This is an instruction on how to install SvxLink server on a Raspberry Pi.  *The instruction has been updated to use the dpkg (packet manager for Debian) (2025-07-07)*. 
 
