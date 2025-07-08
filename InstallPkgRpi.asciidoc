@@ -45,7 +45,7 @@ The packaging tool (cpack) will generate a file named with the version you downl
 
   sudo dpkg -i svxlink-25.05.1-Linux.deb
   
-=== Download Sounds
+=== Installation of sounds
 
 Swedish:
 
