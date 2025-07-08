@@ -4,8 +4,8 @@ This is an instruction on how to install SvxLink server on a Raspberry Pi.  *The
 
 * The SvxLink source code is downloaded from Github and a package is built locally on the Raspberry Pi and installed by dpkg, the package manager for Debian.
 * Installation of Sound files
-* Basic test of the SvxLink installation with a speaker as TX (Transmitter)
-* Audio calibration
+* Basic test of the SvxLink installation with a speaker as TX (Transmitter) (no radio)
+* Audio calibration with radio connected
 
 == Prepare the Raspberry Pi: Install Raspberry Pi OS Lite (32bit) without Desktop.
 
@@ -160,7 +160,7 @@ Stop SvxLink by pressing ctrl-c.
 
 TODO
 
-= Audio calibration
+= Audio calibration with radio connected
 
 Both the Tx (Transmitter) and the RX (Receiver) audio levels need to be calibrated. Please use the calibration tool *devcal* provided with SvxLink.
 
