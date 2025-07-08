@@ -3,6 +3,11 @@
 
 
 [[Installationfromprebuiltbinaries]]
+
+== Installation instruction for SvxLink on Raspberry Pi ==
+
+* link:InstallSrcHwRpi[Installation instruction for SvxLink on Raspberry Pi using a locally built package]
+
 == Installation using packages ==
 The support for installing SvxLink from prebuilt packages is unfortunately
 poor in most distributions. To improve the situation, more active package
