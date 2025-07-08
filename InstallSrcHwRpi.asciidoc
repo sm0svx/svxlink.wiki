@@ -1,6 +1,6 @@
 = Install SvxLink on Raspberry Pi
 
-This is an instruction on how to install SvxLink server on a Raspberry Pi.
+This is an instruction on how to install SvxLink server on a Raspberry Pi.  *The instruction has been updated to use the dpkg (packet manager for Debian) (2025-07-07)*. 
 
 * The SvxLink source code is downloaded from Github and a package is built locally on the Raspberry Pi and installed by dpkg, the package manager for Debian.
 * Installation of Sound files
@@ -194,6 +194,12 @@ Follow the suggested method in devcal manual, using RTL dongle as measurement re
 
   man devcal
 
+== Save audio settings
+
+  sudo alsactl store
+
+All settings of sliders etc in alsamixer is saved in a file, default: /var/lib/alsa/asound.state.
+
 = Commands to start and stop SvxLink
 
 == Start SvxLink now and always after reboot
@@ -245,7 +251,9 @@ If you want to make your own modifications of sounds and TCL-files for the event
   cd /usr/share/svxlink/sounds/
   sudo ln -s ../../../../etc/svxlink/local-sounds.d/ local
 
+
 -- Backup configuration files
 
 Make a backup of all files under /etc/svxlink/
+Backup you alsa configuration file: /var/lib/alsa/asound.state
 
