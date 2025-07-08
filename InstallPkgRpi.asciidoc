@@ -1,6 +1,6 @@
-= Install SvxLink from source on Raspberry Pi
+= Install SvxLink on Raspberry Pi
 
-This is an instruction on how to install svxlink from source code.
+This is an instruction on how to install SvxLink server on a Raspberry Pi.
 
 * The SvxLink source code is downloaded from Github and a package is built locally on the Raspberry Pi and installed by dpkg, the package manager for Debian.
 * Installation of Sound files
