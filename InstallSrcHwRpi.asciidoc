@@ -175,7 +175,7 @@ The audio coming from the receiver needs to be adjusted in several steps.
 . Adjust the received deviation based on a signal generator or transmitter with a known calibration. (devcal)
 . Adjust the SvxLink signal level detector, used for the SIGLEV squelch or a Voter. (siglevdetcal)
 
-=== Procedure
+=== Ste-by-step procedure for Rx level calibration
 
 * Connect un-squelched audio with noise from the receiver to the sound card INPUT (MIC or LINE IN), 
 * In the Rx1 section in /etc/svxlink/svxlink.conf, configure AUDIO_DEV and AUDIO_CHANNEL settings.
