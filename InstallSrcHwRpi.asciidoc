@@ -29,7 +29,7 @@ This list is verified on Rapberry Pi OS is verified on debian version 12 (bookwo
 
 === Download the software from Github and generate a package (.deb)
 
-  git clone http://github.com/sm0svx/svxlink.git
+  git clone https://github.com/sm0svx/svxlink.git
   cd svxlink
   git checkout 25.05.1
 
