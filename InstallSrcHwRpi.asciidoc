@@ -259,6 +259,6 @@ If you want to make your own modifications of sounds and TCL-files for the event
 
 Make a backup of all files under /etc/svxlink/
 
-Make a backup of your directory containing /var/lib/svxlink/pki"
+Make a backup of your directory containing /var/lib/svxlink/pki
 
 Backup your alsa configuration file: /var/lib/alsa/asound.state
