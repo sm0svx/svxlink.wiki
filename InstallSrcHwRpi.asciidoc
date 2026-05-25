@@ -31,9 +31,9 @@ This list is verified on Rapberry Pi OS is verified on debian version 12 (bookwo
 
   git clone https://github.com/sm0svx/svxlink.git
   cd svxlink
-  git checkout 25.05.1
+  git checkout 26.05
 
-The "git checkout" command selects the SvxLink release 25.05.1. Choose other release if needed. If no specific release is checked out, "master" will be default. The master branch should be considered as pre-release and sometimes less tested and documented.
+The "git checkout" command selects the SvxLink release 26.05. Choose other release if needed. If no specific release is checked out, "master" will be default. The master branch should be considered as pre-release and sometimes less tested and documented.
 
   mkdir src/build
   cd src/build
@@ -44,9 +44,9 @@ The "git checkout" command selects the SvxLink release 25.05.1. Choose other rel
 
 === Install the package
 
-The packaging tool (cpack) will generate a file named with the version you downloaded. Example: svxlink-25.05.1-Linux.deb
+The packaging tool (cpack) will generate a file named with the version you downloaded. Example: svxlink-26.05-Linux.deb
 
-  sudo dpkg -i svxlink-25.05.1-Linux.deb
+  sudo dpkg -i svxlink-26.05-Linux.deb
   
 === Installation of sounds
 
@@ -60,8 +60,8 @@ Swedish:
 English:
 
   cd /usr/share/svxlink/sounds/
-  sudo curl -LO https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases/download/24.02/svxlink-sounds-en_US-heather-16k-24.02.tar.bz2
-  sudo tar xvjf svxlink-sounds-en_US-heather-16k-24.02.tar.bz2
+  sudo curl -LO https://github.com/sm0svx/svxlink-sounds-en_US-heather/releases/download/25.05/svxlink-sounds-en_US-heather-16k-25.05.tar.bz2
+  sudo tar xvjf svxlink-sounds-en_US-heather-16k-25.05.tar.bz2
   sudo ln -s en_US-heather-16k en_US
 
 == SvxLink is now installed!
