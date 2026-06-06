@@ -262,3 +262,11 @@ Make a backup of all files under /etc/svxlink/
 Make a backup of your directory containing /var/lib/svxlink/pki
 
 Backup your alsa configuration file: /var/lib/alsa/asound.state
+
+Example backup:
+
+  sudo tar cvzf svxlink-config-$(date +%y%m%d).tar.gz /var/lib/svxlink/pki /etc/svxlink /var/lib/alsa
+
+Example restore:
+
+  sudo tar xvzf svxlink-config-YYMMDD.tar.gz -C/
